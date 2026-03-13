@@ -1,0 +1,36 @@
+{
+  "Propaganda": {
+    "Gesamt": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    },
+    "Vor_1939": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    },
+    "Ab_1939": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    }
+  },
+  "Unterhaltung": {
+    "Gesamt": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    },
+    "Vor_1939": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    },
+    "Ab_1939": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    }
+  }
+}

@@ -1,0 +1,629 @@
+film,filmLabel,date,wikipediaLink
+http://www.wikidata.org/entity/Q701551,Das Testament des Dr. Mabuse,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Testament_des_Dr._Mabuse_(1933)
+http://www.wikidata.org/entity/Q153124,S.A. Mann Brand,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/S.A._Mann_Brand
+http://www.wikidata.org/entity/Q375306,Liebelei,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Liebelei_(1933)
+http://www.wikidata.org/entity/Q442253,Hans Westmar,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hans_Westmar
+http://www.wikidata.org/entity/Q823752,Leise flehen meine Lieder,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Leise_flehen_meine_Lieder
+http://www.wikidata.org/entity/Q826199,Lachende Erben,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Lachende_Erben
+http://www.wikidata.org/entity/Q831638,Morgenrot,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Morgenrot_(Film)
+http://www.wikidata.org/entity/Q834109,SOS Eisberg,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/SOS_Eisberg
+http://www.wikidata.org/entity/Q1118010,Reifende Jugend,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Reifende_Jugend_(1933)
+http://www.wikidata.org/entity/Q573077,Viktor und Viktoria,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Viktor_und_Viktoria_(1933)
+http://www.wikidata.org/entity/Q1197631,Der Tunnel,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Tunnel_(1933)
+http://www.wikidata.org/entity/Q1304846,Ein Lied geht um die Welt,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Lied_geht_um_die_Welt_(1933)
+http://www.wikidata.org/entity/Q998712,Ich und die Kaiserin,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_und_die_Kaiserin
+http://www.wikidata.org/entity/Q3275400,Madame ne veut pas d’enfants,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Madame_ne_veut_pas_d%E2%80%99enfants
+http://www.wikidata.org/entity/Q3614556,Des jungen Dessauers große Liebe,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Des_jungen_Dessauers_gro%C3%9Fe_Liebe
+http://www.wikidata.org/entity/Q3633639,Liebe muß verstanden sein,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Liebe_mu%C3%9F_verstanden_sein
+http://www.wikidata.org/entity/Q3705767,Der Choral von Leuthen,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Choral_von_Leuthen
+http://www.wikidata.org/entity/Q3705776,Der Judas von Tirol,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Judas_von_Tirol_(1933)
+http://www.wikidata.org/entity/Q13423837,Ein gewisser Herr Gran,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_gewisser_Herr_Gran
+http://www.wikidata.org/entity/Q13423840,Eine Stadt steht kopf,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eine_Stadt_steht_Kopf
+http://www.wikidata.org/entity/Q13423842,Wenn am Sonntagabend die Dorfmusik spielt,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wenn_am_Sonntagabend_die_Dorfmusik_spielt_(1933)
+http://www.wikidata.org/entity/Q3778691,Walzerkrieg,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Walzerkrieg
+http://www.wikidata.org/entity/Q3545659,Sonnenstrahl,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sonnenstrahl_(Film)
+http://www.wikidata.org/entity/Q3945148,Saison in Kairo,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Saison_in_Kairo
+http://www.wikidata.org/entity/Q7750271,Der Läufer von Marathon,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_L%C3%A4ufer_von_Marathon
+http://www.wikidata.org/entity/Q7766299,Der Stern von Valencia,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Stern_von_Valencia
+http://www.wikidata.org/entity/Q5226479,Das häßliche Mädchen,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_h%C3%A4%C3%9Fliche_M%C3%A4dchen
+http://www.wikidata.org/entity/Q5463764,Flüchtlinge,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Fl%C3%BCchtlinge_(Film)
+http://www.wikidata.org/entity/Q7734537,Die Blume von Hawaii,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Blume_von_Hawaii_(1933)
+http://www.wikidata.org/entity/Q7740608,Salon Dora Green,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Salon_Dora_Green
+http://www.wikidata.org/entity/Q15222810,Ein Unsichtbarer geht durch die Stadt,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Unsichtbarer_geht_durch_die_Stadt
+http://www.wikidata.org/entity/Q15222807,Sprung in den Abgrund,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sprung_in_den_Abgrund
+http://www.wikidata.org/entity/Q16418168,Die blonde Christl,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_blonde_Christl
+http://www.wikidata.org/entity/Q15859668,Kleiner Mann – was nun?,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kleiner_Mann_%E2%80%93_was_nun%3F_(Film)
+http://www.wikidata.org/entity/Q15990840,Schleppzug M 17,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schleppzug_M_17
+"http://www.wikidata.org/entity/Q20743925,""Manolescu, der Fürst der Diebe"",1933-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Manolescu,_der_F%C3%BCrst_der_Diebe"""
+http://www.wikidata.org/entity/Q20931770,Es gibt nur eine Liebe,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Es_gibt_nur_eine_Liebe
+http://www.wikidata.org/entity/Q21685478,Madame wünscht keine Kinder,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Madame_w%C3%BCnscht_keine_Kinder_(1933)
+http://www.wikidata.org/entity/Q21035746,Keine Angst vor Liebe,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Keine_Angst_vor_Liebe
+http://www.wikidata.org/entity/Q26794493,Ein Lied für Dich,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Lied_f%C3%BCr_Dich
+http://www.wikidata.org/entity/Q27044011,Ganovenehre,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ganovenehre_(1933)
+http://www.wikidata.org/entity/Q27835272,Blutendes Deutschland,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Blutendes_Deutschland
+"http://www.wikidata.org/entity/Q56660262,""Kind, ich freu’ mich auf Dein Kommen"",1933-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Kind,_ich_freu%E2%80%99_mich_auf_Dein_Kommen"""
+http://www.wikidata.org/entity/Q63884474,Heut' kommt’s drauf an,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Heut%E2%80%99_kommt%E2%80%99s_drauf_an
+http://www.wikidata.org/entity/Q106070268,Insel der Dämonen,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Insel_der_D%C3%A4monen
+http://www.wikidata.org/entity/Q27832316,Spione am Werk,1933-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Spione_am_Werk_(1933)
+http://www.wikidata.org/entity/Q28137114,Tausend für eine Nacht,1933-01-10T00:00:00Z,https://de.wikipedia.org/wiki/Tausend_f%C3%BCr_eine_Nacht
+http://www.wikidata.org/entity/Q25206003,Der Große Bluff,1933-02-02T00:00:00Z,https://de.wikipedia.org/wiki/Der_gro%C3%9Fe_Bluff_(1933)
+http://www.wikidata.org/entity/Q21869890,Das Meer ruft,1933-02-23T00:00:00Z,https://de.wikipedia.org/wiki/Das_Meer_ruft
+http://www.wikidata.org/entity/Q24905192,...und wer küßt mich?,1933-03-07T00:00:00Z,https://de.wikipedia.org/wiki/%E2%80%A6_und_wer_k%C3%BC%C3%9Ft_mich%3F_(1933)
+http://www.wikidata.org/entity/Q3072316,Brennendes Geheimnis,1933-03-20T00:00:00Z,https://de.wikipedia.org/wiki/Brennendes_Geheimnis_(1933)
+http://www.wikidata.org/entity/Q127021,M,1933-03-31T00:00:00Z,https://de.wikipedia.org/wiki/M_(1931)
+http://www.wikidata.org/entity/Q2943595,Was Frauen träumen,1933-04-04T00:00:00Z,https://de.wikipedia.org/wiki/Was_Frauen_tr%C3%A4umen
+http://www.wikidata.org/entity/Q4066554,Anna und Elisabeth,1933-04-13T00:00:00Z,https://de.wikipedia.org/wiki/Anna_und_Elisabeth
+http://www.wikidata.org/entity/Q701551,Das Testament des Dr. Mabuse,1933-04-21T00:00:00Z,https://de.wikipedia.org/wiki/Das_Testament_des_Dr._Mabuse_(1933)
+http://www.wikidata.org/entity/Q3129448,Heimkehr ins Glück,1933-08-18T00:00:00Z,https://de.wikipedia.org/wiki/Heimkehr_ins_Gl%C3%BCck
+http://www.wikidata.org/entity/Q406920,Hitlerjunge Quex,1933-09-12T00:00:00Z,https://de.wikipedia.org/wiki/Hitlerjunge_Quex
+http://www.wikidata.org/entity/Q19893377,Unsichtbare Gegner,1933-09-18T00:00:00Z,https://de.wikipedia.org/wiki/Unsichtbare_Gegner_(1933)
+http://www.wikidata.org/entity/Q406920,Hitlerjunge Quex,1933-09-19T00:00:00Z,https://de.wikipedia.org/wiki/Hitlerjunge_Quex
+http://www.wikidata.org/entity/Q3027333,Die schönen Tage von Aranjuez,1933-09-22T00:00:00Z,https://de.wikipedia.org/wiki/Die_sch%C3%B6nen_Tage_von_Aranjuez_(1933)
+http://www.wikidata.org/entity/Q21035651,Drei blaue Jungs – ein blondes Mädel,1933-10-02T00:00:00Z,https://de.wikipedia.org/wiki/Drei_blaue_Jungs_%E2%80%93_ein_blondes_M%C3%A4del
+http://www.wikidata.org/entity/Q20983748,Der Traum vom Rhein,1933-10-18T00:00:00Z,https://de.wikipedia.org/wiki/Der_Traum_vom_Rhein
+http://www.wikidata.org/entity/Q19895679,Skandal in Budapest,1933-11-03T00:00:00Z,https://de.wikipedia.org/wiki/Skandal_in_Budapest
+http://www.wikidata.org/entity/Q17061905,Der Page vom Dalmasse-Hotel,1933-11-23T00:00:00Z,https://de.wikipedia.org/wiki/Der_Page_vom_Dalmasse-Hotel
+http://www.wikidata.org/entity/Q700206,Der Sieg des Glaubens,1933-12-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Sieg_des_Glaubens
+http://www.wikidata.org/entity/Q3040383,Du haut en bas,1933-12-08T00:00:00Z,https://de.wikipedia.org/wiki/Du_haut_en_bas
+http://www.wikidata.org/entity/Q27963256,Inge und die Millionen,1933-12-22T00:00:00Z,https://de.wikipedia.org/wiki/Inge_und_die_Millionen
+http://www.wikidata.org/entity/Q777837,Schwarzer Jäger Johanna,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schwarzer_J%C3%A4ger_Johanna
+"http://www.wikidata.org/entity/Q43838,""Liebe, Tod und Teufel"",1934-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Liebe,_Tod_und_Teufel_(1934)"""
+http://www.wikidata.org/entity/Q428380,Die englische Heirat,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_englische_Heirat
+http://www.wikidata.org/entity/Q820645,Gold,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gold_(1934)
+http://www.wikidata.org/entity/Q1156457,Da stimmt was nicht,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Da_stimmt_was_nicht
+http://www.wikidata.org/entity/Q1170463,Das Stahltier,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Stahltier
+http://www.wikidata.org/entity/Q1192961,Der Doppelgänger,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Doppelg%C3%A4nger_(1934)
+http://www.wikidata.org/entity/Q1215740,Die Reiter von Deutsch-Ostafrika,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Reiter_von_Deutsch-Ostafrika
+http://www.wikidata.org/entity/Q1217480,Die Welt ohne Maske,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Welt_ohne_Maske
+http://www.wikidata.org/entity/Q1305316,Ein Walzer für dich,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Walzer_f%C3%BCr_dich
+http://www.wikidata.org/entity/Q975846,Hohe Schule,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hohe_Schule_(Film)
+http://www.wikidata.org/entity/Q1748379,Stoßtrupp 1917,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sto%C3%9Ftrupp_1917
+http://www.wikidata.org/entity/Q1615056,Herz ist Trumpf,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Herz_ist_Trumpf_(1934)
+http://www.wikidata.org/entity/Q2296239,So ein Flegel,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/So_ein_Flegel
+http://www.wikidata.org/entity/Q3695860,So endete eine Liebe,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/So_endete_eine_Liebe
+http://www.wikidata.org/entity/Q13423846,Der Schimmelreiter,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Schimmelreiter_(1934)
+http://www.wikidata.org/entity/Q7160371,Peer Gynt,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Peer_Gynt_(1934)
+http://www.wikidata.org/entity/Q7880995,Um das Menschenrecht,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Um_das_Menschenrecht
+http://www.wikidata.org/entity/Q7884354,The Unfinished Symphony,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/The_Unfinished_Symphony
+http://www.wikidata.org/entity/Q7718473,Der schwarze Walfisch,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_schwarze_Walfisch
+http://www.wikidata.org/entity/Q15807527,Ein Mann will nach Deutschland,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Mann_will_nach_Deutschland
+http://www.wikidata.org/entity/Q5927755,Schloß Hubertus,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schlo%C3%9F_Hubertus_(1934)
+http://www.wikidata.org/entity/Q6785332,Der Herr der Welt,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Herr_der_Welt_(1934)
+http://www.wikidata.org/entity/Q8019232,Wilhelm Tell,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wilhelm_Tell_(1934)
+http://www.wikidata.org/entity/Q15990798,Der junge Baron Neuhaus,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_junge_Baron_Neuhaus
+http://www.wikidata.org/entity/Q20649889,Elisabeth und der Narr,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Elisabeth_und_der_Narr
+http://www.wikidata.org/entity/Q21035652,Die Finanzen des Großherzogs,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Finanzen_des_Gro%C3%9Fherzogs_(1934)
+http://www.wikidata.org/entity/Q21035672,Hanneles Himmelfahrt,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hanneles_Himmelfahrt_(1934)
+http://www.wikidata.org/entity/Q21035653,Pipin der Kurze,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Pipin_der_Kurze
+http://www.wikidata.org/entity/Q21035684,Zwischen zwei Herzen,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Zwischen_zwei_Herzen
+http://www.wikidata.org/entity/Q21035747,Die Insel,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Insel_(1934)
+http://www.wikidata.org/entity/Q21035749,Freut Euch des Lebens,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Freut_Euch_des_Lebens_(1934)
+http://www.wikidata.org/entity/Q21035751,Lockvogel (1934),1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Lockvogel_(1934)
+http://www.wikidata.org/entity/Q23902654,Das verlorene Tal,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_verlorene_Tal
+http://www.wikidata.org/entity/Q56290988,Die Liebe siegt,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Liebe_siegt_(1934)
+"http://www.wikidata.org/entity/Q56487529,""Ein Kind, ein Hund, ein Vagabund"",1934-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Ein_Kind,_ein_Hund,_ein_Vagabund"""
+http://www.wikidata.org/entity/Q60284176,Das unsterbliche Lied,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_unsterbliche_Lied
+http://www.wikidata.org/entity/Q93482122,Der Firmling,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Firmling
+http://www.wikidata.org/entity/Q105488435,Die Töchter ihrer Exzellenz,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_T%C3%B6chter_ihrer_Exzellenz
+http://www.wikidata.org/entity/Q106108494,Konjunkturritter,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Konjunkturritter
+http://www.wikidata.org/entity/Q107210116,Abschiedswalzer,1934-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Abschiedswalzer_(Film)
+http://www.wikidata.org/entity/Q17026501,Mutter und Kind,1934-01-04T00:00:00Z,https://de.wikipedia.org/wiki/Mutter_und_Kind_(1934)
+http://www.wikidata.org/entity/Q28196129,Nordpol – Ahoi!,1934-01-06T00:00:00Z,https://de.wikipedia.org/wiki/Nordpol_%E2%80%93_Ahoi!
+http://www.wikidata.org/entity/Q2155398,Rivalen der Luft,1934-01-19T00:00:00Z,https://de.wikipedia.org/wiki/Rivalen_der_Luft
+http://www.wikidata.org/entity/Q18206691,Einmal eine große Dame sein,1934-02-10T00:00:00Z,https://de.wikipedia.org/wiki/Einmal_eine_gro%C3%9Fe_Dame_sein_(1934)
+http://www.wikidata.org/entity/Q20814471,Der Springer von Pontresina,1934-05-23T00:00:00Z,https://de.wikipedia.org/wiki/Der_Springer_von_Pontresina
+http://www.wikidata.org/entity/Q17063634,Taifun,1934-07-27T00:00:00Z,https://de.wikipedia.org/wiki/Polizeiakte_909
+http://www.wikidata.org/entity/Q2715747,Heinz im Mond,1934-09-05T00:00:00Z,https://de.wikipedia.org/wiki/Heinz_im_Mond
+http://www.wikidata.org/entity/Q1199777,Der verlorene Sohn,1934-09-06T00:00:00Z,https://de.wikipedia.org/wiki/Der_verlorene_Sohn_(1934)
+http://www.wikidata.org/entity/Q17511491,Fürst Woronzeff,1934-10-02T00:00:00Z,https://de.wikipedia.org/wiki/F%C3%BCrst_Woronzeff
+http://www.wikidata.org/entity/Q20984321,Ich heirate meine Frau,1934-11-16T00:00:00Z,https://de.wikipedia.org/wiki/Ich_heirate_meine_Frau_(1934)
+http://www.wikidata.org/entity/Q15068197,Der ewige Traum,1934-11-20T00:00:00Z,https://de.wikipedia.org/wiki/Der_ewige_Traum
+http://www.wikidata.org/entity/Q4000544,Prinzessin Turandot,1934-11-30T00:00:00Z,https://de.wikipedia.org/wiki/Prinzessin_Turandot_(1934)
+http://www.wikidata.org/entity/Q475049,Amphitryon – Aus den Wolken kommt das Glück,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Amphitryon_%E2%80%93_Aus_den_Wolken_kommt_das_Gl%C3%BCck
+http://www.wikidata.org/entity/Q497617,Tag der Freiheit! – Unsere Wehrmacht,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Tag_der_Freiheit!_%E2%80%93_Unsere_Wehrmacht
+http://www.wikidata.org/entity/Q325758,Der alte und der junge König,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_alte_und_der_junge_K%C3%B6nig
+http://www.wikidata.org/entity/Q548145,Artisten,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Artisten
+http://www.wikidata.org/entity/Q320288,Friesennot,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Friesennot
+http://www.wikidata.org/entity/Q1194836,Der Klosterjäger,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Klosterj%C3%A4ger_(1935)
+http://www.wikidata.org/entity/Q1701661,Lady Windermeres Fächer,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Lady_Windermeres_F%C3%A4cher_(1935)
+"http://www.wikidata.org/entity/Q1605291,""Henker, Frauen und Soldaten"",1935-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Henker,_Frauen_und_Soldaten"""
+http://www.wikidata.org/entity/Q3766291,Das Mädchen Johanna,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_Johanna
+http://www.wikidata.org/entity/Q3502327,Stützen der Gesellschaft,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/St%C3%BCtzen_der_Gesellschaft
+http://www.wikidata.org/entity/Q4750030,Ein idealer Gatte,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_idealer_Gatte_(1935)
+http://www.wikidata.org/entity/Q7263005,Pygmalion,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Pygmalion_(1935)
+http://www.wikidata.org/entity/Q3222391,Der grüne Domino,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_gr%C3%BCne_Domino
+http://www.wikidata.org/entity/Q3931817,Regine,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Regine_(1935)
+http://www.wikidata.org/entity/Q3016707,Das Mädchen vom Moorhof,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_vom_Moorhof_(1935)
+http://www.wikidata.org/entity/Q4376297,Der Student von Prag,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Student_von_Prag_(1935)
+http://www.wikidata.org/entity/Q6799051,Mazurka,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Mazurka_(1935)
+http://www.wikidata.org/entity/Q16216429,Krach im Hinterhaus,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Krach_im_Hinterhaus_(1935)
+http://www.wikidata.org/entity/Q20723167,Barcarole,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Barcarole_(1935)
+http://www.wikidata.org/entity/Q22813560,Eine Nacht an der Donau,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eine_Nacht_an_der_Donau
+http://www.wikidata.org/entity/Q21035658,Der Außenseiter,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Au%C3%9Fenseiter_(1935)
+http://www.wikidata.org/entity/Q21035692,Die Werft zum grauen Hecht,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Werft_zum_grauen_Hecht
+http://www.wikidata.org/entity/Q21035671,Petersburger Nächte. Walzer an der Newa,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Petersburger_N%C3%A4chte._Walzer_an_der_Newa
+http://www.wikidata.org/entity/Q21035654,Wer wagt – gewinnt,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wer_wagt_%E2%80%93_gewinnt
+http://www.wikidata.org/entity/Q21035755,Der Ammenkönig,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Ammenk%C3%B6nig
+http://www.wikidata.org/entity/Q21035728,Hundert Tage,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hundert_Tage_(Film)
+http://www.wikidata.org/entity/Q53674698,Ich war Jack Mortimer,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_war_Jack_Mortimer_(Film)
+http://www.wikidata.org/entity/Q48674075,Sie und die Drei,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sie_und_die_Drei_(1935)
+http://www.wikidata.org/entity/Q97015931,Wunder des Fliegens,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wunder_des_Fliegens
+http://www.wikidata.org/entity/Q125209202,Varieté,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Variet%C3%A9_(1935)
+http://www.wikidata.org/entity/Q20184160,Glückspilze,1935-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gl%C3%BCckspilze_(1935)
+http://www.wikidata.org/entity/Q20814746,Oberwachtmeister Schwenke,1935-01-14T00:00:00Z,https://de.wikipedia.org/wiki/Oberwachtmeister_Schwenke
+"http://www.wikidata.org/entity/Q2005249,""Nur nicht weich werden, Susanne!"",1935-01-24T00:00:00Z,""https://de.wikipedia.org/wiki/Nur_nicht_weich_werden,_Susanne!"""
+http://www.wikidata.org/entity/Q975846,Hohe Schule,1935-02-06T00:00:00Z,https://de.wikipedia.org/wiki/Hohe_Schule_(Film)
+http://www.wikidata.org/entity/Q56064100,Frischer Wind aus Kanada,1935-02-22T00:00:00Z,https://de.wikipedia.org/wiki/Frischer_Wind_aus_Kanada
+"http://www.wikidata.org/entity/Q19874955,""Knockout – Ein Junges Mädchen, ein Junger Mann"",1935-03-01T00:00:00Z,https://de.wikipedia.org/wiki/Knock_out_(Film)"
+http://www.wikidata.org/entity/Q156497,Triumph des Willens,1935-03-28T00:00:00Z,https://de.wikipedia.org/wiki/Triumph_des_Willens
+http://www.wikidata.org/entity/Q25206310,Endstation,1935-06-04T00:00:00Z,https://de.wikipedia.org/wiki/Endstation_(1935)
+http://www.wikidata.org/entity/Q48674278,Der Kampf mit dem Drachen,1935-06-14T00:00:00Z,https://de.wikipedia.org/wiki/Der_Kampf_mit_dem_Drachen_(1935)
+http://www.wikidata.org/entity/Q3694802,Liselotte von der Pfalz,1935-08-08T00:00:00Z,https://de.wikipedia.org/wiki/Liselotte_von_der_Pfalz_(1935)
+http://www.wikidata.org/entity/Q20814615,Leichte Kavallerie,1935-10-14T00:00:00Z,https://de.wikipedia.org/wiki/Leichte_Kavallerie_(1935)
+"http://www.wikidata.org/entity/Q19973838,""April, April!"",1935-10-24T00:00:00Z,""https://de.wikipedia.org/wiki/April,_April!"""
+http://www.wikidata.org/entity/Q21035663,Einer zuviel an Bord,1935-10-31T00:00:00Z,https://de.wikipedia.org/wiki/Einer_zuviel_an_Bord
+http://www.wikidata.org/entity/Q23710681,Viktoria,1935-11-27T00:00:00Z,https://de.wikipedia.org/wiki/Viktoria_(1935)
+http://www.wikidata.org/entity/Q941279,Die klugen Frauen,1935-12-03T00:00:00Z,https://de.wikipedia.org/wiki/Die_klugen_Frauen
+http://www.wikidata.org/entity/Q20983748,Der Traum vom Rhein,1935-12-08T00:00:00Z,https://de.wikipedia.org/wiki/Der_Traum_vom_Rhein
+http://www.wikidata.org/entity/Q1743590,Kirschen in Nachbars Garten,1935-12-20T00:00:00Z,https://de.wikipedia.org/wiki/Kirschen_in_Nachbars_Garten_(1935)
+http://www.wikidata.org/entity/Q17479173,Schwarze Rosen,1935-12-23T00:00:00Z,https://de.wikipedia.org/wiki/Schwarze_Rosen
+http://www.wikidata.org/entity/Q16169136,Der höhere Befehl,1935-12-30T00:00:00Z,https://de.wikipedia.org/wiki/Der_h%C3%B6here_Befehl
+http://www.wikidata.org/entity/Q481091,Der Kaiser von Kalifornien,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Kaiser_von_Kalifornien_(Film)
+http://www.wikidata.org/entity/Q1168989,Das Hofkonzert,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Hofkonzert
+http://www.wikidata.org/entity/Q1212203,Die Erbschaft,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Erbschaft_(1936)
+http://www.wikidata.org/entity/Q1257093,Drei Mäderl um Schubert,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Drei_M%C3%A4derl_um_Schubert
+http://www.wikidata.org/entity/Q1478794,Fährmann Maria,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/F%C3%A4hrmann_Maria
+http://www.wikidata.org/entity/Q1713241,Spiel an Bord,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Spiel_an_Bord
+http://www.wikidata.org/entity/Q1719040,Allotria,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Allotria_(Film)
+http://www.wikidata.org/entity/Q1775984,Moskau – Shanghai,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Moskau_%E2%80%93_Shanghai
+http://www.wikidata.org/entity/Q1877284,Lumpacivagabundus,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Lumpacivagabundus_(1936)
+http://www.wikidata.org/entity/Q2326393,Stadt Anatol,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Stadt_Anatol
+http://www.wikidata.org/entity/Q3694484,Der Favorit der Kaiserin,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Favorit_der_Kaiserin
+http://www.wikidata.org/entity/Q3793360,Das Schloß in Flandern,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Schlo%C3%9F_in_Flandern
+http://www.wikidata.org/entity/Q4821584,August der Starke,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/August_der_Starke_(1936)
+http://www.wikidata.org/entity/Q4936155,Boccaccio,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Boccaccio_(1936)
+http://www.wikidata.org/entity/Q3822722,Der Dschungel ruft,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Dschungel_ruft
+http://www.wikidata.org/entity/Q7769913,Verräter,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Verr%C3%A4ter_(Film)
+http://www.wikidata.org/entity/Q14952548,Skandal um die Fledermaus,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Skandal_um_die_Fledermaus
+http://www.wikidata.org/entity/Q5419031,Ewiger Wald,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ewiger_Wald
+http://www.wikidata.org/entity/Q12151350,Port Arthur,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Port_Arthur_(Film)
+http://www.wikidata.org/entity/Q15835991,Mädchenjahre einer Königin,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/M%C3%A4dchenjahre_einer_K%C3%B6nigin_(1936)
+http://www.wikidata.org/entity/Q16570611,Schlußakkord,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schlu%C3%9Fakkord_(1936)
+http://www.wikidata.org/entity/Q15260460,90 Minuten Aufenthalt,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/90_Minuten_Aufenthalt
+"http://www.wikidata.org/entity/Q20895538,Intermezzo,1936-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Intermezzo_(1936,_von_B%C3%A1ky)"""
+http://www.wikidata.org/entity/Q21035764,Eine Frau ohne Bedeutung,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eine_Frau_ohne_Bedeutung_(1936)
+http://www.wikidata.org/entity/Q23788296,Das Gäßchen zum Paradies,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_G%C3%A4%C3%9Fchen_zum_Paradies
+http://www.wikidata.org/entity/Q28464754,Unter heißem Himmel,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Unter_hei%C3%9Fem_Himmel_(Film)
+http://www.wikidata.org/entity/Q85633826,Die Kopfjäger von Borneo,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Kopfj%C3%A4ger_von_Borneo
+http://www.wikidata.org/entity/Q88093253,Heißes Blut,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hei%C3%9Fes_Blut_(1936)
+http://www.wikidata.org/entity/Q106223520,Till Eulenspiegel,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Till_Eulenspiegel_(1936)
+http://www.wikidata.org/entity/Q132906713,Beim Rechtsanwalt,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Beim_Rechtsanwalt
+http://www.wikidata.org/entity/Q23565550,Schloß Vogelöd,1936-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schlo%C3%9F_Vogel%C3%B6d_(1936)
+http://www.wikidata.org/entity/Q2450394,Traumulus,1936-01-23T00:00:00Z,https://de.wikipedia.org/wiki/Traumulus
+http://www.wikidata.org/entity/Q19892508,Donogoo Tonka,1936-01-24T00:00:00Z,https://de.wikipedia.org/wiki/Donogoo_Tonka
+http://www.wikidata.org/entity/Q1266876,Durch die Wüste,1936-02-20T00:00:00Z,https://de.wikipedia.org/wiki/Durch_die_W%C3%BCste_(Film)
+http://www.wikidata.org/entity/Q3818573,Savoy-Hotel 217,1936-04-07T00:00:00Z,https://de.wikipedia.org/wiki/Savoy-Hotel_217
+http://www.wikidata.org/entity/Q1192505,Der Bettelstudent,1936-08-07T00:00:00Z,https://de.wikipedia.org/wiki/Der_Bettelstudent_(1936)
+http://www.wikidata.org/entity/Q1300239,Glückskinder,1936-08-19T00:00:00Z,https://de.wikipedia.org/wiki/Gl%C3%BCckskinder
+"http://www.wikidata.org/entity/Q14930453,""Maria, die Magd"",1936-10-02T00:00:00Z,""https://de.wikipedia.org/wiki/Maria,_die_Magd"""
+http://www.wikidata.org/entity/Q17060612,Das Mädchen Irene,1936-10-09T00:00:00Z,https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_Irene
+http://www.wikidata.org/entity/Q18208973,Wenn wir alle Engel wären,1936-10-09T00:00:00Z,https://de.wikipedia.org/wiki/Wenn_wir_alle_Engel_w%C3%A4ren_(1936)
+http://www.wikidata.org/entity/Q1170658,Das Veilchen vom Potsdamer Platz,1936-11-16T00:00:00Z,https://de.wikipedia.org/wiki/Das_Veilchen_vom_Potsdamer_Platz
+"http://www.wikidata.org/entity/Q1241844,""Donner, Blitz und Sonnenschein"",1936-12-22T00:00:00Z,""https://de.wikipedia.org/wiki/Donner,_Blitz_und_Sonnenschein"""
+http://www.wikidata.org/entity/Q56064161,Susanne im Bade,1936-12-31T00:00:00Z,https://de.wikipedia.org/wiki/Susanne_im_Bade_(1936)
+http://www.wikidata.org/entity/Q478262,Gasparone,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gasparone_(1937)
+http://www.wikidata.org/entity/Q734151,Fridericus,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Fridericus_(Film)
+http://www.wikidata.org/entity/Q227464,Zu neuen Ufern,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Zu_neuen_Ufern
+http://www.wikidata.org/entity/Q420232,La Habanera,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/La_Habanera
+http://www.wikidata.org/entity/Q1195896,Der Mustergatte,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Mustergatte_(1937)
+http://www.wikidata.org/entity/Q1334224,Alarm in Peking,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Alarm_in_Peking
+http://www.wikidata.org/entity/Q1674134,Weiße Sklaven,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wei%C3%9Fe_Sklaven
+http://www.wikidata.org/entity/Q1728739,Kapriolen,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kapriolen
+http://www.wikidata.org/entity/Q1625367,Truxa,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Truxa
+http://www.wikidata.org/entity/Q2438772,Togger,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Togger
+http://www.wikidata.org/entity/Q2492659,Und du mein Schatz fährst mit,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Und_du_mein_Schatz_f%C3%A4hrst_mit
+http://www.wikidata.org/entity/Q3634025,Die gelbe Flagge,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_gelbe_Flagge
+http://www.wikidata.org/entity/Q3702922,Das schöne Fräulein Schragg,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_sch%C3%B6ne_Fr%C3%A4ulein_Schragg
+http://www.wikidata.org/entity/Q2282200,Sieben Ohrfeigen,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sieben_Ohrfeigen
+http://www.wikidata.org/entity/Q3142859,Unter Ausschluß der Öffentlichkeit,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Unter_Ausschlu%C3%9F_der_%C3%96ffentlichkeit_(1937)
+http://www.wikidata.org/entity/Q3842236,Madame Bovary,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Madame_Bovary_(1937)
+http://www.wikidata.org/entity/Q7729084,Die Tochter des Samurai,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Tochter_des_Samurai
+http://www.wikidata.org/entity/Q7740458,Der Hund von Baskerville,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Hund_von_Baskerville_(1937)
+http://www.wikidata.org/entity/Q15805216,Der Unwiderstehliche,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Unwiderstehliche_(1937)
+http://www.wikidata.org/entity/Q15842537,Ritt in die Freiheit,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ritt_in_die_Freiheit
+http://www.wikidata.org/entity/Q16905715,Man spricht über Jacqueline,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Man_spricht_%C3%BCber_Jacqueline
+http://www.wikidata.org/entity/Q21035690,Ball im Metropol,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ball_im_Metropol
+http://www.wikidata.org/entity/Q56826325,Serenade,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Serenade_(1937)
+http://www.wikidata.org/entity/Q56291025,Karussell,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Karussell_(1937)
+http://www.wikidata.org/entity/Q106716670,Die Kronzeugin,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Kronzeugin_(1937)
+"http://www.wikidata.org/entity/Q98167420,""Husaren, heraus!"",1937-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Husaren,_heraus"""
+http://www.wikidata.org/entity/Q136295955,Gewitterflug zu Claudia,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gewitterflug_zu_Claudia
+http://www.wikidata.org/entity/Q1218406,Die gläserne Kugel,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_gl%C3%A4serne_Kugel
+"http://www.wikidata.org/entity/Q1917953,""Mein Sohn, der Herr Minister"",1937-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Mein_Sohn,_der_Herr_Minister"""
+http://www.wikidata.org/entity/Q9213723,Abenteuer in Warschau,1937-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Abenteuer_in_Warschau
+http://www.wikidata.org/entity/Q1385695,Menschen ohne Vaterland,1937-02-16T00:00:00Z,https://de.wikipedia.org/wiki/Menschen_ohne_Vaterland
+http://www.wikidata.org/entity/Q21869414,Sein bester Freund,1937-02-26T00:00:00Z,https://de.wikipedia.org/wiki/Sein_bester_Freund_(1937)
+http://www.wikidata.org/entity/Q117031,Der Herrscher,1937-03-17T00:00:00Z,https://de.wikipedia.org/wiki/Der_Herrscher
+http://www.wikidata.org/entity/Q1218580,Die göttliche Jette,1937-03-18T00:00:00Z,https://de.wikipedia.org/wiki/Die_g%C3%B6ttliche_Jette
+http://www.wikidata.org/entity/Q18386064,Die ganz großen Torheiten,1937-04-30T00:00:00Z,https://de.wikipedia.org/wiki/Die_ganz_gro%C3%9Fen_Torheiten
+http://www.wikidata.org/entity/Q17019040,Land der Liebe,1937-06-10T00:00:00Z,https://de.wikipedia.org/wiki/Land_der_Liebe
+"http://www.wikidata.org/entity/Q469480,""Der Mann, der Sherlock Holmes war"",1937-07-15T00:00:00Z,""https://de.wikipedia.org/wiki/Der_Mann,_der_Sherlock_Holmes_war"""
+http://www.wikidata.org/entity/Q3119245,Eine Fresse zum Verlieben,1937-09-15T00:00:00Z,https://de.wikipedia.org/wiki/Der_Herzensbrecher_(1937)
+http://www.wikidata.org/entity/Q1199852,Der zerbrochene Krug,1937-10-19T00:00:00Z,https://de.wikipedia.org/wiki/Der_zerbrochene_Krug_(1937)
+http://www.wikidata.org/entity/Q27959644,Fanny Elßler,1937-11-04T00:00:00Z,https://de.wikipedia.org/wiki/Fanny_El%C3%9Fler_(Film)
+http://www.wikidata.org/entity/Q21646157,Der Biberpelz,1937-12-03T00:00:00Z,https://de.wikipedia.org/wiki/Der_Biberpelz_(1937)
+http://www.wikidata.org/entity/Q9355490,Tango Notturno,1937-12-22T00:00:00Z,https://de.wikipedia.org/wiki/Tango_Notturno
+http://www.wikidata.org/entity/Q479817,Preußische Liebesgeschichte,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Preu%C3%9Fische_Liebesgeschichte
+http://www.wikidata.org/entity/Q834269,Der Berg ruft,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Berg_ruft
+http://www.wikidata.org/entity/Q1170673,Das Verlegenheitskind,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Verlegenheitskind
+http://www.wikidata.org/entity/Q1197948,Der Weg in die Welt,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Weg_in_die_Welt
+http://www.wikidata.org/entity/Q1192548,Der Blaufuchs,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Blaufuchs
+http://www.wikidata.org/entity/Q1197410,Der Tiger von Eschnapur,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Tiger_von_Eschnapur_(1938)
+http://www.wikidata.org/entity/Q1215055,Die Nacht ist nicht allein zum Schlafen da,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Nacht_ist_nicht_allein_zum_Schlafen_da
+http://www.wikidata.org/entity/Q877990,Heimat,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Heimat_(1938)
+"http://www.wikidata.org/entity/Q1109802,""Menschen, Tiere, Sensationen"",1938-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Menschen,_Tiere,_Sensationen"""
+http://www.wikidata.org/entity/Q1216978,Die Umwege des schönen Karl,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Umwege_des_sch%C3%B6nen_Karl
+http://www.wikidata.org/entity/Q1307028,Pour le Mérite,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Pour_le_M%C3%A9rite_(Film)
+http://www.wikidata.org/entity/Q1687938,Tanz auf dem Vulkan,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Tanz_auf_dem_Vulkan_(1938)
+http://www.wikidata.org/entity/Q1723325,Sergeant Berry,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sergeant_Berry
+http://www.wikidata.org/entity/Q1947465,Mordsache Holm,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Mordsache_Holm
+http://www.wikidata.org/entity/Q1964677,Nanon,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Nanon_(1938)
+"http://www.wikidata.org/entity/Q1964781,""Nanu, Sie kennen Korff noch nicht?"",1938-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Nanu,_Sie_kennen_Korff_noch_nicht%3F"""
+http://www.wikidata.org/entity/Q1964963,Napoleon ist an allem schuld,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Napoleon_ist_an_allem_schuld
+http://www.wikidata.org/entity/Q3236613,Es leuchten die Sterne,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Es_leuchten_die_Sterne
+http://www.wikidata.org/entity/Q3413481,Die 4 Gesellen,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_4_Gesellen
+http://www.wikidata.org/entity/Q7750410,Heiratsschwindler,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Heiratsschwindler_(Film)
+http://www.wikidata.org/entity/Q5553691,Gestern und heute,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gestern_und_heute
+http://www.wikidata.org/entity/Q15226334,Der unmögliche Herr Pitt,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_unm%C3%B6gliche_Herr_Pitt
+http://www.wikidata.org/entity/Q15823259,Kautschuk,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kautschuk_(Film)
+http://www.wikidata.org/entity/Q15859666,Kleiner Mann – ganz groß,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kleiner_Mann_%E2%80%93_ganz_gro%C3%9F_(1938)
+http://www.wikidata.org/entity/Q16933629,Eine Nacht im Mai,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eine_Nacht_im_Mai
+http://www.wikidata.org/entity/Q17478937,Jugend,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Jugend_(1938)
+http://www.wikidata.org/entity/Q19892194,Am seidenen Faden,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Am_seidenen_Faden_(1938)
+http://www.wikidata.org/entity/Q27590721,Das Mädchen von gestern Nacht,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_von_gestern_Nacht
+http://www.wikidata.org/entity/Q51078935,Das Leben kann so schön sein,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Leben_kann_so_sch%C3%B6n_sein
+http://www.wikidata.org/entity/Q60076424,Frau Sixta,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Frau_Sixta_(Film)
+http://www.wikidata.org/entity/Q106716686,Diskretion - Ehrensache,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Diskretion_%E2%80%93_Ehrensache
+http://www.wikidata.org/entity/Q106716687,Gastspiel im Paradies,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gastspiel_im_Paradies
+http://www.wikidata.org/entity/Q106716681,Großalarm,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gro%C3%9Falarm_(1938)
+http://www.wikidata.org/entity/Q158069,Olympia,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Olympia_(Film)
+http://www.wikidata.org/entity/Q104519481,Altes Herz geht auf die Reise,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Altes_Herz_geht_auf_die_Reise_(1938)
+http://www.wikidata.org/entity/Q20851084,Ich liebe Dich,1938-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_liebe_Dich_(1938)
+http://www.wikidata.org/entity/Q1195750,Der Maulkorb,1938-02-11T00:00:00Z,https://de.wikipedia.org/wiki/Der_Maulkorb_(1938)
+http://www.wikidata.org/entity/Q15822546,Kameraden auf See,1938-03-12T00:00:00Z,https://de.wikipedia.org/wiki/Kameraden_auf_See
+http://www.wikidata.org/entity/Q1481667,Fünf Millionen suchen einen Erben,1938-04-01T00:00:00Z,https://de.wikipedia.org/wiki/F%C3%BCnf_Millionen_suchen_einen_Erben
+http://www.wikidata.org/entity/Q16931136,Verklungene Melodie,1938-04-17T00:00:00Z,https://de.wikipedia.org/wiki/Verklungene_Melodie
+http://www.wikidata.org/entity/Q17098495,Die kleine und die große Liebe,1938-04-29T00:00:00Z,https://de.wikipedia.org/wiki/Die_kleine_und_die_gro%C3%9Fe_Liebe
+http://www.wikidata.org/entity/Q17062812,Fahrendes Volk,1938-07-01T00:00:00Z,https://de.wikipedia.org/wiki/Fahrendes_Volk_(Film)
+http://www.wikidata.org/entity/Q1034919,Capriccio,1938-08-11T00:00:00Z,https://de.wikipedia.org/wiki/Capriccio_(1938)
+http://www.wikidata.org/entity/Q2520816,Verwehte Spuren,1938-08-26T00:00:00Z,https://de.wikipedia.org/wiki/Verwehte_Spuren
+http://www.wikidata.org/entity/Q18208317,Die Frau am Scheidewege,1938-08-26T00:00:00Z,https://de.wikipedia.org/wiki/Die_Frau_am_Scheidewege
+http://www.wikidata.org/entity/Q1197007,Der Spieler,1938-09-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Spieler_(1938)
+http://www.wikidata.org/entity/Q1682005,Rote Orchideen,1938-09-08T00:00:00Z,https://de.wikipedia.org/wiki/Rote_Orchideen
+"http://www.wikidata.org/entity/Q18208518,Du und ich,1938-09-14T00:00:00Z,""https://de.wikipedia.org/wiki/Du_und_ich_(1938,_Wolfgang_Liebeneiner)"""
+http://www.wikidata.org/entity/Q20814538,Ein Mädchen geht an Land,1938-09-30T00:00:00Z,https://de.wikipedia.org/wiki/Ein_M%C3%A4dchen_geht_an_Land
+http://www.wikidata.org/entity/Q60738323,Die Nacht der Entscheidung,1938-12-22T00:00:00Z,https://de.wikipedia.org/wiki/Die_Nacht_der_Entscheidung_(1938)
+http://www.wikidata.org/entity/Q17511129,Lauter Lügen,1938-12-23T00:00:00Z,https://de.wikipedia.org/wiki/Lauter_L%C3%BCgen
+http://www.wikidata.org/entity/Q19898263,Frauen für Golden Hill,1938-12-30T00:00:00Z,https://de.wikipedia.org/wiki/Frauen_f%C3%BCr_Golden_Hill
+http://www.wikidata.org/entity/Q124246,Das unsterbliche Herz,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_unsterbliche_Herz
+http://www.wikidata.org/entity/Q324734,Bel Ami,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Bel_Ami_(1939)
+http://www.wikidata.org/entity/Q596042,Anton der Letzte,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Anton_der_Letzte
+"http://www.wikidata.org/entity/Q638451,""Robert Koch, der Bekämpfer des Todes"",1939-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Robert_Koch,_der_Bek%C3%A4mpfer_des_Todes"""
+http://www.wikidata.org/entity/Q1168087,Männer müssen so sein,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/M%C3%A4nner_m%C3%BCssen_so_sein
+http://www.wikidata.org/entity/Q1193425,Der Florentiner Hut,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Florentiner_Hut_(1939)
+http://www.wikidata.org/entity/Q1257183,Drei Unteroffiziere,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Drei_Unteroffiziere
+http://www.wikidata.org/entity/Q1260523,Gold in New Frisco,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gold_in_New_Frisco
+http://www.wikidata.org/entity/Q1449781,Robert und Bertram,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Robert_und_Bertram_(1939)
+http://www.wikidata.org/entity/Q1571788,Hallo Janine,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hallo_Janine
+http://www.wikidata.org/entity/Q1631021,Hotel Sacher,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hotel_Sacher_(1939)
+http://www.wikidata.org/entity/Q1920759,Menschen vom Varieté,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Menschen_vom_Variet%C3%A9
+http://www.wikidata.org/entity/Q3662291,Ins blaue Leben,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ins_blaue_Leben
+http://www.wikidata.org/entity/Q3818295,Das Abenteuer geht weiter,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Abenteuer_geht_weiter
+http://www.wikidata.org/entity/Q2215150,Salonwagen E 417,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Salonwagen_E_417
+http://www.wikidata.org/entity/Q2721239,Hurra! Ich bin Papa!,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hurra!_Ich_bin_Papa!
+http://www.wikidata.org/entity/Q3528587,Die Reise nach Tilsit,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Reise_nach_Tilsit_(1939)
+http://www.wikidata.org/entity/Q3204407,Brand im Ozean,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Brand_im_Ozean
+http://www.wikidata.org/entity/Q3965246,Verdacht auf Ursula,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Verdacht_auf_Ursula
+http://www.wikidata.org/entity/Q7764418,Der singende Tor,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_singende_Tor
+http://www.wikidata.org/entity/Q7899219,Aufruhr in Damaskus,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Aufruhr_in_Damaskus
+http://www.wikidata.org/entity/Q14943989,Der Stammbaum des Dr. Pistorius,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Stammbaum_des_Dr._Pistorius
+http://www.wikidata.org/entity/Q15809865,Flucht ins Dunkel,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Flucht_ins_Dunkel
+http://www.wikidata.org/entity/Q15819975,Im Kampf gegen den Weltfeind,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Im_Kampf_gegen_den_Weltfeind
+http://www.wikidata.org/entity/Q15825500,Legion Condor,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Legion_Condor_(Film)
+http://www.wikidata.org/entity/Q15833561,Mann für Mann,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Mann_f%C3%BCr_Mann_(Film)
+http://www.wikidata.org/entity/Q15839510,Paradies der Junggesellen,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Paradies_der_Junggesellen
+http://www.wikidata.org/entity/Q17632480,Das Lied der Wüste,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Lied_der_W%C3%BCste
+http://www.wikidata.org/entity/Q21035667,Waldrausch,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Waldrausch_(1939)
+http://www.wikidata.org/entity/Q21035745,Die kluge Schwiegermutter,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_kluge_Schwiegermutter
+http://www.wikidata.org/entity/Q21035729,Ihr erstes Erlebnis,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ihr_erstes_Erlebnis
+http://www.wikidata.org/entity/Q30749611,Sensationsprozeß Casilla,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sensationsproze%C3%9F_Casilla
+http://www.wikidata.org/entity/Q33106631,Der Gouverneur,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Gouverneur_(Film)
+http://www.wikidata.org/entity/Q58911269,Im Namen des Volkes,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Im_Namen_des_Volkes_(1939)
+http://www.wikidata.org/entity/Q62612790,Der letzte Appell,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_letzte_Appell
+http://www.wikidata.org/entity/Q62612793,Zentrale Rio,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Zentrale_Rio
+http://www.wikidata.org/entity/Q88464501,Die goldene Maske,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_goldene_Maske_(Film)
+http://www.wikidata.org/entity/Q97614052,Eine kleine Nachtmusik,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eine_kleine_Nachtmusik_(Film)
+http://www.wikidata.org/entity/Q106716692,Der Edelweißkönig,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Edelwei%C3%9Fk%C3%B6nig_(1939)
+http://www.wikidata.org/entity/Q106716699,Die Stimme aus dem Äther,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Stimme_aus_dem_%C3%84ther
+http://www.wikidata.org/entity/Q106716706,Streit um den Knaben Jo,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Streit_um_den_Knaben_Jo
+http://www.wikidata.org/entity/Q27832054,Ich bin Sebastian Ott,1939-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_bin_Sebastian_Ott
+http://www.wikidata.org/entity/Q20649974,Drei wunderschöne Tage,1939-01-27T00:00:00Z,https://de.wikipedia.org/wiki/Drei_wundersch%C3%B6ne_Tage
+http://www.wikidata.org/entity/Q17155975,Der Schritt vom Wege,1939-02-09T00:00:00Z,https://de.wikipedia.org/wiki/Der_Schritt_vom_Wege
+http://www.wikidata.org/entity/Q39048677,Der grüne Kaiser,1939-02-13T00:00:00Z,https://de.wikipedia.org/wiki/Der_gr%C3%BCne_Kaiser
+http://www.wikidata.org/entity/Q39050121,Ein hoffnungsloser Fall,1939-03-07T00:00:00Z,https://de.wikipedia.org/wiki/Ein_hoffnungsloser_Fall
+http://www.wikidata.org/entity/Q1301617,Wasser für Canitoga,1939-03-10T00:00:00Z,https://de.wikipedia.org/wiki/Wasser_f%C3%BCr_Canitoga
+http://www.wikidata.org/entity/Q17041543,Ziel in den Wolken,1939-03-10T00:00:00Z,https://de.wikipedia.org/wiki/Ziel_in_den_Wolken
+http://www.wikidata.org/entity/Q17039536,Frau am Steuer,1939-06-20T00:00:00Z,https://de.wikipedia.org/wiki/Frau_am_Steuer
+http://www.wikidata.org/entity/Q15825500,Legion Condor,1939-07-06T00:00:00Z,https://de.wikipedia.org/wiki/Legion_Condor_(Film)
+http://www.wikidata.org/entity/Q20984321,Ich heirate meine Frau,1939-07-27T00:00:00Z,https://de.wikipedia.org/wiki/Ich_heirate_meine_Frau_(1934)
+http://www.wikidata.org/entity/Q51200935,Die Geliebte,1939-07-28T00:00:00Z,https://de.wikipedia.org/wiki/Die_Geliebte_(1939)
+http://www.wikidata.org/entity/Q17113194,Das Ekel,1939-08-04T00:00:00Z,https://de.wikipedia.org/wiki/Das_Ekel_(1939)
+http://www.wikidata.org/entity/Q820654,Es war eine rauschende Ballnacht,1939-08-13T00:00:00Z,https://de.wikipedia.org/wiki/Es_war_eine_rauschende_Ballnacht
+http://www.wikidata.org/entity/Q18351138,Unsterblicher Walzer,1939-08-24T00:00:00Z,https://de.wikipedia.org/wiki/Unsterblicher_Walzer
+http://www.wikidata.org/entity/Q1743945,Kitty und die Weltkonferenz,1939-08-25T00:00:00Z,https://de.wikipedia.org/wiki/Kitty_und_die_Weltkonferenz
+http://www.wikidata.org/entity/Q5016445,Kadetten,1939-09-05T00:00:00Z,https://de.wikipedia.org/wiki/Kadetten_(1941)
+http://www.wikidata.org/entity/Q39049106,Zwölf Minuten nach zwölf,1939-09-27T00:00:00Z,https://de.wikipedia.org/wiki/Zw%C3%B6lf_Minuten_nach_Zw%C3%B6lf
+http://www.wikidata.org/entity/Q21869531,Leinen aus Irland,1939-10-16T00:00:00Z,https://de.wikipedia.org/wiki/Leinen_aus_Irland_(1939)
+http://www.wikidata.org/entity/Q1156307,D III 88,1939-10-26T00:00:00Z,https://de.wikipedia.org/wiki/D_III_88
+http://www.wikidata.org/entity/Q21646714,Johannisfeuer,1939-11-03T00:00:00Z,https://de.wikipedia.org/wiki/Johannisfeuer_(1939)
+http://www.wikidata.org/entity/Q18206994,Maria Ilona,1939-12-14T00:00:00Z,https://de.wikipedia.org/wiki/Maria_Ilona
+http://www.wikidata.org/entity/Q55639469,Kongo-Express,1939-12-15T00:00:00Z,https://de.wikipedia.org/wiki/Kongo-Express
+http://www.wikidata.org/entity/Q3549629,Mutterliebe,1939-12-19T00:00:00Z,https://de.wikipedia.org/wiki/Mutterliebe_(1939)
+http://www.wikidata.org/entity/Q15990812,Befreite Hände,1939-12-20T00:00:00Z,https://de.wikipedia.org/wiki/Befreite_H%C3%A4nde
+http://www.wikidata.org/entity/Q1520997,Wir tanzen um die Welt,1939-12-22T00:00:00Z,https://de.wikipedia.org/wiki/Wir_tanzen_um_die_Welt
+http://www.wikidata.org/entity/Q481457,Friedrich Schiller – Der Triumph eines Genies,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Friedrich_Schiller_%E2%80%93_Der_Triumph_eines_Genies
+http://www.wikidata.org/entity/Q324513,Bismarck,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Bismarck_(1940)
+http://www.wikidata.org/entity/Q329208,Der Marsch zum Führer,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Marsch_zum_F%C3%BChrer
+http://www.wikidata.org/entity/Q818849,Jud Süß,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Jud_S%C3%BC%C3%9F_(1940)
+http://www.wikidata.org/entity/Q820719,Der Fuchs von Glenarvon,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Fuchs_von_Glenarvon
+http://www.wikidata.org/entity/Q826883,Kampf um Norwegen – Feldzug 1940,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kampf_um_Norwegen_%E2%80%93_Feldzug_1940
+http://www.wikidata.org/entity/Q1168931,Das Herz der Königin,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Herz_der_K%C3%B6nigin
+http://www.wikidata.org/entity/Q1171609,Das sündige Dorf,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_s%C3%BCndige_Dorf_(1940)
+http://www.wikidata.org/entity/Q1212870,Die Geierwally,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Geierwally_(1940)
+http://www.wikidata.org/entity/Q874857,Die Rothschilds,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Rothschilds_(1940)
+http://www.wikidata.org/entity/Q1305100,Ein Robinson,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Robinson
+http://www.wikidata.org/entity/Q1642339,Hänsel und Gretel,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/H%C3%A4nsel_und_Gretel_(1940)
+http://www.wikidata.org/entity/Q1516584,Kleider machen Leute,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kleider_machen_Leute_(1940)
+http://www.wikidata.org/entity/Q1784188,Kora Terry,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kora_Terry
+http://www.wikidata.org/entity/Q1609985,Rosen in Tirol,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Rosen_in_Tirol
+"http://www.wikidata.org/entity/Q2451419,""Trenck, der Pandur"",1940-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Trenck,_der_Pandur"""
+http://www.wikidata.org/entity/Q2568905,Wiener G’schichten,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wiener_G%E2%80%99schichten
+http://www.wikidata.org/entity/Q3856423,Michelangelo – Das Leben eines Titanen,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Michelangelo_%E2%80%93_Das_Leben_eines_Titanen
+http://www.wikidata.org/entity/Q5261159,Der Herr im Haus,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Herr_im_Haus
+http://www.wikidata.org/entity/Q15214757,Im Schatten des Berges,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Im_Schatten_des_Berges
+http://www.wikidata.org/entity/Q15809267,Falschmünzer,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Falschm%C3%BCnzer_(Film)
+http://www.wikidata.org/entity/Q4025038,Zwei Welten,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Zwei_Welten_(1940)
+http://www.wikidata.org/entity/Q10671245,Ihr Privatsekretär,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ihr_Privatsekret%C3%A4r_(1940)
+http://www.wikidata.org/entity/Q15275271,Der Feuerteufel,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Feuerteufel_(1940)
+http://www.wikidata.org/entity/Q20588562,Liebesschule,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Liebesschule
+http://www.wikidata.org/entity/Q21035688,Casanova heiratet,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Casanova_heiratet
+http://www.wikidata.org/entity/Q21035683,Ein Mann auf Abwegen,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Mann_auf_Abwegen
+http://www.wikidata.org/entity/Q24820739,Bal paré,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Bal_par%C3%A9
+http://www.wikidata.org/entity/Q21035733,Der Kleinstadtpoet,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Kleinstadtpoet
+http://www.wikidata.org/entity/Q45151459,Rumpelstilzchen,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Rumpelstilzchen_(1940)
+http://www.wikidata.org/entity/Q101209942,Aus erster Ehe,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Aus_erster_Ehe
+http://www.wikidata.org/entity/Q102047183,Alles Schwindel,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Alles_Schwindel_(1940)
+http://www.wikidata.org/entity/Q64768699,Kriminalkommissar Eyck,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kriminalkommissar_Eyck
+http://www.wikidata.org/entity/Q87821518,Lauter Liebe,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Lauter_Liebe
+http://www.wikidata.org/entity/Q92746771,Ein Leben lang,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Leben_lang_(1940)
+http://www.wikidata.org/entity/Q106716724,Der dunkle Punkt,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_dunkle_Punkt
+http://www.wikidata.org/entity/Q106716719,Donauschiffer,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Donauschiffer
+"http://www.wikidata.org/entity/Q106716722,""Wie konntest Du, Veronika!"",1940-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Wie_konntest_Du,_Veronika!"""
+http://www.wikidata.org/entity/Q106720177,Fahrt ins Leben,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Fahrt_ins_Leben
+http://www.wikidata.org/entity/Q137387138,Geburtstagsfilm für Joseph Goebbels,1940-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Geburtstagsfilm_f%C3%BCr_Joseph_Goebbels
+http://www.wikidata.org/entity/Q60738058,Der ewige Quell,1940-01-19T00:00:00Z,https://de.wikipedia.org/wiki/Der_ewige_Quell_(Film)
+http://www.wikidata.org/entity/Q39074730,Nanette,1940-01-23T00:00:00Z,https://de.wikipedia.org/wiki/Nanette_(Film)
+http://www.wikidata.org/entity/Q16512681,Stern von Rio,1940-03-20T00:00:00Z,https://de.wikipedia.org/wiki/Stern_von_Rio_(1940)
+http://www.wikidata.org/entity/Q18022433,Krambambuli (Film) (1940),1940-05-10T00:00:00Z,https://de.wikipedia.org/wiki/Krambambuli_(1940)
+http://www.wikidata.org/entity/Q20814908,Frau nach Maß,1940-06-14T00:00:00Z,https://de.wikipedia.org/wiki/Frau_nach_Ma%C3%9F
+http://www.wikidata.org/entity/Q17747853,Meine Tochter lebt in Wien,1940-07-16T00:00:00Z,https://de.wikipedia.org/wiki/Meine_Tochter_lebt_in_Wien
+http://www.wikidata.org/entity/Q28961518,Die drei Codonas,1940-08-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_3_Codonas
+http://www.wikidata.org/entity/Q28196245,Links der Isar – rechts der Spree,1940-09-05T00:00:00Z,https://de.wikipedia.org/wiki/Links_der_Isar_%E2%80%93_rechts_der_Spree_(1940)
+http://www.wikidata.org/entity/Q17060595,Das Fräulein von Barnhelm,1940-10-18T00:00:00Z,https://de.wikipedia.org/wiki/Das_Fr%C3%A4ulein_von_Barnhelm
+http://www.wikidata.org/entity/Q15809413,Feinde,1940-11-07T00:00:00Z,https://de.wikipedia.org/wiki/Feinde
+http://www.wikidata.org/entity/Q165642,Der ewige Jude,1940-11-28T00:00:00Z,https://de.wikipedia.org/wiki/Der_ewige_Jude
+http://www.wikidata.org/entity/Q28961520,Zwischen Hamburg und Haiti,1940-11-29T00:00:00Z,https://de.wikipedia.org/wiki/Zwischen_Hamburg_und_Haiti_(Film)
+http://www.wikidata.org/entity/Q48671654,Sieben Jahre Pech,1940-12-19T00:00:00Z,https://de.wikipedia.org/wiki/Sieben_Jahre_Pech
+http://www.wikidata.org/entity/Q2026623,Operette,1940-12-20T00:00:00Z,https://de.wikipedia.org/wiki/Operette_(Film)
+http://www.wikidata.org/entity/Q18209387,Unser Fräulein Doktor,1940-12-20T00:00:00Z,https://de.wikipedia.org/wiki/Unser_Fr%C3%A4ulein_Doktor
+http://www.wikidata.org/entity/Q875875,Wunschkonzert,1940-12-30T00:00:00Z,https://de.wikipedia.org/wiki/Wunschkonzert_(1940)
+http://www.wikidata.org/entity/Q466931,Ohm Krüger,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ohm_Kr%C3%BCger_(Film)
+http://www.wikidata.org/entity/Q597045,U-Boote westwärts!,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/U-Boote_westw%C3%A4rts!
+http://www.wikidata.org/entity/Q426462,…reitet für Deutschland,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/%E2%80%A6_reitet_f%C3%BCr_Deutschland
+http://www.wikidata.org/entity/Q820528,Komödianten,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kom%C3%B6dianten_(1941)
+http://www.wikidata.org/entity/Q826351,Mein Leben für Irland,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Mein_Leben_f%C3%BCr_Irland
+http://www.wikidata.org/entity/Q829979,Friedemann Bach,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Friedemann_Bach_(Film)
+http://www.wikidata.org/entity/Q1197951,Der Weg ins Freie,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Weg_ins_Freie_(1941)
+http://www.wikidata.org/entity/Q1171624,Das tapfere Schneiderlein,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_tapfere_Schneiderlein_(1941)
+http://www.wikidata.org/entity/Q1392947,Venus vor Gericht,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Venus_vor_Gericht
+http://www.wikidata.org/entity/Q1228723,Stukas,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Stukas
+http://www.wikidata.org/entity/Q1451565,Frauen sind doch bessere Diplomaten,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Frauen_sind_doch_bessere_Diplomaten
+http://www.wikidata.org/entity/Q1451714,Symphonie einer Weltstadt,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Symphonie_einer_Weltstadt
+http://www.wikidata.org/entity/Q1658890,Illusion,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Illusion_(1941)
+http://www.wikidata.org/entity/Q1521810,Jenny und der Herr im Frack,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Jenny_und_der_Herr_im_Frack
+"http://www.wikidata.org/entity/Q1698154,""Quax, der Bruchpilot"",1941-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Quax,_der_Bruchpilot"""
+"http://www.wikidata.org/entity/Q1783932,""Kopf hoch, Johannes!"",1941-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Kopf_hoch,_Johannes!"""
+http://www.wikidata.org/entity/Q1823740,Liebe ist zollfrei,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Liebe_ist_zollfrei
+http://www.wikidata.org/entity/Q1589593,Hauptsache glücklich,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hauptsache_gl%C3%BCcklich
+http://www.wikidata.org/entity/Q2585402,Wir bitten zum Tanz,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wir_bitten_zum_Tanz
+http://www.wikidata.org/entity/Q3617958,Annelie,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Annelie_(1941)
+http://www.wikidata.org/entity/Q13489583,Dasein ohne Leben,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Dasein_ohne_Leben
+http://www.wikidata.org/entity/Q2676081,Die schwedische Nachtigall,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_schwedische_Nachtigall
+http://www.wikidata.org/entity/Q15792815,Blutsbrüderschaft,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Blutsbr%C3%BCderschaft_(1941)
+http://www.wikidata.org/entity/Q15815605,Himmelstürmer,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Himmelst%C3%BCrmer
+http://www.wikidata.org/entity/Q6817346,Menschen im Sturm,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Menschen_im_Sturm
+http://www.wikidata.org/entity/Q15820673,Jakko,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Jakko
+http://www.wikidata.org/entity/Q15822059,Jungens,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Jungens
+http://www.wikidata.org/entity/Q18698460,Frau Luna,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Frau_Luna_(1941)
+http://www.wikidata.org/entity/Q18914769,Das andere Ich,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_andere_Ich_(1941)
+http://www.wikidata.org/entity/Q18611846,Alarm,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Alarm_(1941)
+http://www.wikidata.org/entity/Q21035687,Immer nur Du,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Immer_nur_Du
+http://www.wikidata.org/entity/Q48833802,Leichte Muse,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Leichte_Muse_(Film_1941)
+http://www.wikidata.org/entity/Q58307364,Tanz mit dem Kaiser,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Tanz_mit_dem_Kaiser
+http://www.wikidata.org/entity/Q59308158,Am Abend auf der Heide,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Am_Abend_auf_der_Heide
+http://www.wikidata.org/entity/Q79836821,Alarmstufe V,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Alarmstufe_V
+http://www.wikidata.org/entity/Q79836836,Spähtrupp Hallgarten,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sp%C3%A4htrupp_Hallgarten
+http://www.wikidata.org/entity/Q106716732,Sechs Tage Heimaturlaub,1941-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sechs_Tage_Heimaturlaub
+http://www.wikidata.org/entity/Q18389743,Das Mädchen von Fanö,1941-01-24T00:00:00Z,https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_von_Fan%C3%B6
+http://www.wikidata.org/entity/Q820835,Carl Peters,1941-03-21T00:00:00Z,https://de.wikipedia.org/wiki/Carl_Peters_(Film)
+http://www.wikidata.org/entity/Q15856109,Über alles in der Welt,1941-03-21T00:00:00Z,https://de.wikipedia.org/wiki/%C3%9Cber_alles_in_der_Welt
+"http://www.wikidata.org/entity/Q759344,""Auf Wiedersehn, Franziska"",1941-04-24T00:00:00Z,""https://de.wikipedia.org/wiki/Auf_Wiedersehn,_Franziska"""
+http://www.wikidata.org/entity/Q1193719,Der Gasmann,1941-08-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Gasmann
+http://www.wikidata.org/entity/Q873531,Heimkehr,1941-08-31T00:00:00Z,https://de.wikipedia.org/wiki/Heimkehr_(1941)
+http://www.wikidata.org/entity/Q17101013,Clarissa,1941-09-08T00:00:00Z,https://de.wikipedia.org/wiki/Clarissa_(Film)
+http://www.wikidata.org/entity/Q1451565,Frauen sind doch bessere Diplomaten,1941-10-30T00:00:00Z,https://de.wikipedia.org/wiki/Frauen_sind_doch_bessere_Diplomaten
+http://www.wikidata.org/entity/Q480696,Der große König,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_gro%C3%9Fe_K%C3%B6nig
+http://www.wikidata.org/entity/Q562046,Die goldene Stadt,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_goldene_Stadt
+http://www.wikidata.org/entity/Q569185,Anschlag auf Baku,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Anschlag_auf_Baku
+http://www.wikidata.org/entity/Q825972,G.P.U.,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/GPU_(Film)
+http://www.wikidata.org/entity/Q1198835,Der große Schatten,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_gro%C3%9Fe_Schatten
+http://www.wikidata.org/entity/Q1212179,Die Entlassung,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Entlassung
+http://www.wikidata.org/entity/Q2558829,Wen die Götter lieben,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wen_die_G%C3%B6tter_lieben_(1942)
+http://www.wikidata.org/entity/Q4641117,Der 5. Juni,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_5._Juni
+http://www.wikidata.org/entity/Q3958304,Sieben Jahre Glück,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sieben_Jahre_Gl%C3%BCck
+http://www.wikidata.org/entity/Q7762956,Der zweite Schuß,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_zweite_Schu%C3%9F_(1943)
+http://www.wikidata.org/entity/Q7768726,Die Sache mit Styx,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Sache_mit_Styx
+http://www.wikidata.org/entity/Q5226480,Das große Spiel,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_gro%C3%9Fe_Spiel_(1942)
+http://www.wikidata.org/entity/Q5530063,Geheimakte W.B. 1,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Geheimakte_W.B._1
+http://www.wikidata.org/entity/Q15810840,Fronttheater,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Fronttheater
+http://www.wikidata.org/entity/Q15815601,Himmelhunde,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Himmelhunde
+http://www.wikidata.org/entity/Q16530271,Ein Zug fährt ab,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Zug_f%C3%A4hrt_ab
+http://www.wikidata.org/entity/Q4016019,Hab’ mich lieb!,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hab%E2%80%99_mich_lieb!
+http://www.wikidata.org/entity/Q18019344,Die heimliche Gräfin,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_heimliche_Gr%C3%A4fin
+http://www.wikidata.org/entity/Q19368738,Zwischen Himmel und Erde,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Zwischen_Himmel_und_Erde_(1942)
+http://www.wikidata.org/entity/Q22967844,Anuschka,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Anuschka_(Film)
+http://www.wikidata.org/entity/Q21035687,Immer nur Du,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Immer_nur_Du
+http://www.wikidata.org/entity/Q21035660,Sommerliebe,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sommerliebe_(1942)
+http://www.wikidata.org/entity/Q56070693,Der Hochtourist,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Hochtourist_(1942)
+http://www.wikidata.org/entity/Q59326107,Hände hoch!,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/H%C3%A4nde_hoch!_(1942)
+http://www.wikidata.org/entity/Q82654317,Sophienlund,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sophienlund_(1943)
+http://www.wikidata.org/entity/Q106716740,Brüderlein fein,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Br%C3%BCderlein_fein_(Film)
+http://www.wikidata.org/entity/Q106716743,Einmal der liebe Herrgott sein,1942-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Einmal_der_liebe_Herrgott_sein
+http://www.wikidata.org/entity/Q2605162,Zwei in einer großen Stadt,1942-01-23T00:00:00Z,https://de.wikipedia.org/wiki/Zwei_in_einer_gro%C3%9Fen_Stadt
+http://www.wikidata.org/entity/Q21869645,Viel Lärm um Nixi,1942-02-19T00:00:00Z,https://de.wikipedia.org/wiki/Viel_L%C3%A4rm_um_Nixi
+http://www.wikidata.org/entity/Q1677547,Schicksal,1942-03-18T00:00:00Z,https://de.wikipedia.org/wiki/Schicksal_(1942)
+http://www.wikidata.org/entity/Q2568856,Wiener Blut,1942-04-02T00:00:00Z,https://de.wikipedia.org/wiki/Wiener_Blut_(1942)
+http://www.wikidata.org/entity/Q15807537,Ein Windstoß,1942-04-23T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Windsto%C3%9F
+http://www.wikidata.org/entity/Q39050681,Der Fall Rainer,1942-05-12T00:00:00Z,https://de.wikipedia.org/wiki/Der_Fall_Rainer
+http://www.wikidata.org/entity/Q56291008,Kleine Residenz,1942-05-28T00:00:00Z,https://de.wikipedia.org/wiki/Kleine_Residenz_(1942)
+http://www.wikidata.org/entity/Q1622546,Hochzeit auf Bärenhof,1942-06-08T00:00:00Z,https://de.wikipedia.org/wiki/Hochzeit_auf_B%C3%A4renhof
+http://www.wikidata.org/entity/Q324717,Rembrandt,1942-06-19T00:00:00Z,https://de.wikipedia.org/wiki/Rembrandt_(1942)
+http://www.wikidata.org/entity/Q500431,Andreas Schlüter,1942-09-11T00:00:00Z,https://de.wikipedia.org/wiki/Andreas_Schl%C3%BCter_(Film)
+http://www.wikidata.org/entity/Q1308019,Wir machen Musik,1942-10-08T00:00:00Z,https://de.wikipedia.org/wiki/Wir_machen_Musik
+http://www.wikidata.org/entity/Q16984082,Geliebte Welt,1942-10-30T00:00:00Z,https://de.wikipedia.org/wiki/Geliebte_Welt
+http://www.wikidata.org/entity/Q2677421,Dr. Crippen an Bord,1942-11-06T00:00:00Z,https://de.wikipedia.org/wiki/Dr._Crippen_an_Bord
+http://www.wikidata.org/entity/Q16831067,Diesel,1942-11-13T00:00:00Z,https://de.wikipedia.org/wiki/Diesel_(1942)
+http://www.wikidata.org/entity/Q679670,Titanic,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Titanic_(1943)
+http://www.wikidata.org/entity/Q338377,Der weiße Traum,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_wei%C3%9Fe_Traum
+http://www.wikidata.org/entity/Q569912,Münchhausen,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/M%C3%BCnchhausen_(Film)
+http://www.wikidata.org/entity/Q604534,Wenn die Sonne wieder scheint,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wenn_die_Sonne_wieder_scheint
+http://www.wikidata.org/entity/Q390739,Romanze in Moll,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Romanze_in_Moll
+http://www.wikidata.org/entity/Q439232,Altes Herz wird wieder jung,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Altes_Herz_wird_wieder_jung
+http://www.wikidata.org/entity/Q829458,Besatzung Dora,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Besatzung_Dora
+http://www.wikidata.org/entity/Q834883,Geheimnis Tibet,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Geheimnis_Tibet
+http://www.wikidata.org/entity/Q1167810,Das Ferienkind,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Ferienkind
+http://www.wikidata.org/entity/Q1218429,Die goldene Spinne,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_goldene_Spinne
+http://www.wikidata.org/entity/Q1514164,Germanin – Die Geschichte einer kolonialen Tat,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Germanin_%E2%80%93_Die_Geschichte_einer_kolonialen_Tat
+http://www.wikidata.org/entity/Q1514246,Maske in Blau,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Maske_in_Blau_(1943)
+http://www.wikidata.org/entity/Q1734110,Karneval der Liebe,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Karneval_der_Liebe
+http://www.wikidata.org/entity/Q2051247,Paracelsus,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Paracelsus_(Film)
+http://www.wikidata.org/entity/Q2568798,Wien 1910,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wien_1910
+http://www.wikidata.org/entity/Q2730054,Ich vertraue Dir meine Frau an,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_vertraue_Dir_meine_Frau_an
+http://www.wikidata.org/entity/Q3205461,Der ewige Klang,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_ewige_Klang
+http://www.wikidata.org/entity/Q7762956,Der zweite Schuß,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_zweite_Schu%C3%9F_(1943)
+http://www.wikidata.org/entity/Q15812966,Großstadtmelodie,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gro%C3%9Fstadtmelodie
+http://www.wikidata.org/entity/Q17479357,Die Wirtin zum Weißen Röß'l,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Wirtin_zum_Wei%C3%9Fen_R%C3%B6%C3%9Fl
+http://www.wikidata.org/entity/Q18209598,Der kleine Grenzverkehr,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_kleine_Grenzverkehr_(Film)
+http://www.wikidata.org/entity/Q20795336,Kohlhiesels Töchter,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kohlhiesels_T%C3%B6chter_(1943)
+http://www.wikidata.org/entity/Q21035771,Gabriele Dambrone,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gabriele_Dambrone
+http://www.wikidata.org/entity/Q21035702,Man rede mir nicht von Liebe,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Man_rede_mir_nicht_von_Liebe
+http://www.wikidata.org/entity/Q30901630,Schwarz auf Weiß,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schwarz_auf_Wei%C3%9F_(1943)
+http://www.wikidata.org/entity/Q92747906,Am Ende der Welt,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Am_Ende_der_Welt_(1947)
+http://www.wikidata.org/entity/Q106716745,Die große Nummer,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_gro%C3%9Fe_Nummer_(1943)
+http://www.wikidata.org/entity/Q105268337,Reise in die Vergangenheit,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Reise_in_die_Vergangenheit_(1943)
+http://www.wikidata.org/entity/Q89188986,Die Gattin,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Gattin
+http://www.wikidata.org/entity/Q89188963,Geliebter Schatz,1943-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Geliebter_Schatz
+"http://www.wikidata.org/entity/Q28038675,""Liebe, Leidenschaft und Leid"",1943-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Liebe,_Leidenschaft_und_Leid"""
+http://www.wikidata.org/entity/Q2673053,Damals,1943-03-03T00:00:00Z,https://de.wikipedia.org/wiki/Damals_(Film)
+http://www.wikidata.org/entity/Q701551,Das Testament des Dr. Mabuse,1943-03-19T00:00:00Z,https://de.wikipedia.org/wiki/Das_Testament_des_Dr._Mabuse_(1933)
+http://www.wikidata.org/entity/Q3486192,Frauen sind keine Engel,1943-03-23T00:00:00Z,https://de.wikipedia.org/wiki/Frauen_sind_keine_Engel
+"http://www.wikidata.org/entity/Q19893100,""Himmel, wir erben ein Schloß"",1943-04-16T00:00:00Z,""https://de.wikipedia.org/wiki/Himmel,_wir_erben_ein_Schlo%C3%9F!"""
+http://www.wikidata.org/entity/Q18209158,Liebespremiere,1943-06-11T00:00:00Z,https://de.wikipedia.org/wiki/Liebespremiere
+http://www.wikidata.org/entity/Q56290969,Tonelli,1943-07-12T00:00:00Z,https://de.wikipedia.org/wiki/Tonelli_(Film)
+http://www.wikidata.org/entity/Q1167214,Das Bad auf der Tenne,1943-07-30T00:00:00Z,https://de.wikipedia.org/wiki/Das_Bad_auf_der_Tenne_(1943)
+http://www.wikidata.org/entity/Q20001763,Der Unendliche Weg,1943-08-24T00:00:00Z,https://de.wikipedia.org/wiki/Der_unendliche_Weg
+http://www.wikidata.org/entity/Q205957,Zirkus Renz,1943-09-10T00:00:00Z,https://de.wikipedia.org/wiki/Zirkus_Renz
+http://www.wikidata.org/entity/Q679670,Titanic,1943-09-24T00:00:00Z,https://de.wikipedia.org/wiki/Titanic_(1943)
+http://www.wikidata.org/entity/Q21869434,Ich werde dich auf Händen tragen,1943-10-19T00:00:00Z,https://de.wikipedia.org/wiki/Ich_werde_dich_auf_H%C3%A4nden_tragen_(1943)
+http://www.wikidata.org/entity/Q2635536,Akrobat schö-ö-ö-n,1943-12-01T00:00:00Z,https://de.wikipedia.org/wiki/Akrobat_sch%C3%B6-%C3%B6-%C3%B6-n
+http://www.wikidata.org/entity/Q443733,Die Frau meiner Träume,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Frau_meiner_Tr%C3%A4ume
+http://www.wikidata.org/entity/Q1169530,Das Leben geht weiter,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Leben_geht_weiter_(Film)
+http://www.wikidata.org/entity/Q1199256,Der kleine Muck,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_kleine_Muck_(1944)
+http://www.wikidata.org/entity/Q1193144,Der Engel mit dem Saitenspiel,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Engel_mit_dem_Saitenspiel
+http://www.wikidata.org/entity/Q1196320,Der Puppenspieler (unvollendeter Film),1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Puppenspieler_(unvollendeter_Film)
+http://www.wikidata.org/entity/Q1217674,Die Zaubergeige,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Zaubergeige_(Film)
+http://www.wikidata.org/entity/Q1643798,Schrammeln,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Schrammeln
+http://www.wikidata.org/entity/Q1366490,Es lebe die Liebe,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Es_lebe_die_Liebe
+http://www.wikidata.org/entity/Q1548193,Große Freiheit Nr. 7,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Gro%C3%9Fe_Freiheit_Nr._7
+http://www.wikidata.org/entity/Q1713318,Junge Adler,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Junge_Adler
+http://www.wikidata.org/entity/Q2085938,Philharmoniker,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Philharmoniker
+http://www.wikidata.org/entity/Q1639752,Sommernächte,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sommern%C3%A4chte
+http://www.wikidata.org/entity/Q3787620,Hundstage,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Hundstage_(1944)
+http://www.wikidata.org/entity/Q7131490,Panorama,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Panorama-Farbmonatsschau
+http://www.wikidata.org/entity/Q15809272,Familie Buchholz,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Familie_Buchholz
+http://www.wikidata.org/entity/Q15836489,Neigungsehe,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Neigungsehe
+http://www.wikidata.org/entity/Q15851610,Träumerei,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Tr%C3%A4umerei_(Film)
+http://www.wikidata.org/entity/Q17632325,Der Verteidiger hat das Wort,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Verteidiger_hat_das_Wort
+http://www.wikidata.org/entity/Q18620285,Das Herz muß schweigen,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Herz_mu%C3%9F_schweigen
+http://www.wikidata.org/entity/Q24820737,Ich hab’ von dir geträumt,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ich_hab%E2%80%99_von_dir_getr%C3%A4umt
+http://www.wikidata.org/entity/Q27835274,Die Affäre Roedern,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Aff%C3%A4re_Roedern
+http://www.wikidata.org/entity/Q30901016,Das Konzert,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Konzert_(1944)
+http://www.wikidata.org/entity/Q55641338,Orient-Express,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Orient-Express_(1944)
+http://www.wikidata.org/entity/Q60076340,Der gebieterische Ruf,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_gebieterische_Ruf
+http://www.wikidata.org/entity/Q92745804,Am Vorabend,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Am_Vorabend
+http://www.wikidata.org/entity/Q92745328,Der Majoratsherr,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Majoratsherr
+http://www.wikidata.org/entity/Q106716762,Ein fröhliches Haus,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_fr%C3%B6hliches_Haus
+http://www.wikidata.org/entity/Q106716761,Seinerzeit zu meiner Zeit,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Seinerzeit_zu_meiner_Zeit
+http://www.wikidata.org/entity/Q134319542,In flagranti,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/In_flagranti_(Film)
+http://www.wikidata.org/entity/Q106716764,Das Leben ruft,1944-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Leben_ruft
+http://www.wikidata.org/entity/Q13359969,Die Feuerzangenbowle,1944-01-28T00:00:00Z,https://de.wikipedia.org/wiki/Die_Feuerzangenbowle_(1944)
+http://www.wikidata.org/entity/Q15836978,Nora,1944-02-14T00:00:00Z,https://de.wikipedia.org/wiki/Nora_(1944)
+http://www.wikidata.org/entity/Q82805115,Eine Frau für drei Tage,1944-05-19T00:00:00Z,https://de.wikipedia.org/wiki/Eine_Frau_f%C3%BCr_drei_Tage
+http://www.wikidata.org/entity/Q679670,Titanic,1944-07-14T00:00:00Z,https://de.wikipedia.org/wiki/Titanic_(1943)
+http://www.wikidata.org/entity/Q55641165,Musik in Salzburg,1944-09-08T00:00:00Z,https://de.wikipedia.org/wiki/Musik_in_Salzburg
+http://www.wikidata.org/entity/Q20002722,Junge Herzen,1944-11-30T00:00:00Z,https://de.wikipedia.org/wiki/Junge_Herzen
+http://www.wikidata.org/entity/Q205693,Opfergang,1944-12-08T00:00:00Z,https://de.wikipedia.org/wiki/Opfergang_(1944)
+http://www.wikidata.org/entity/Q21646465,Der grüne Salon,1944-12-26T00:00:00Z,https://de.wikipedia.org/wiki/Der_gr%C3%BCne_Salon
+http://www.wikidata.org/entity/Q13423957,Ein Mann wie Maximilian,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Ein_Mann_wie_Maximilian
+http://www.wikidata.org/entity/Q7924385,Via Mala,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Via_Mala_(1945)
+http://www.wikidata.org/entity/Q5261147,Der Fall Molander,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Fall_Molander
+http://www.wikidata.org/entity/Q15226280,Der Mann im Sattel,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Mann_im_Sattel_(1945)
+http://www.wikidata.org/entity/Q18347185,Das alte Lied,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_alte_Lied_(1945)
+http://www.wikidata.org/entity/Q15854922,Wo ist Herr Belling?,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wo_ist_Herr_Belling%3F
+http://www.wikidata.org/entity/Q18918010,Das seltsame Fräulein Sylvia,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_seltsame_Fr%C3%A4ulein_Sylvia
+http://www.wikidata.org/entity/Q18920623,Der Scheiterhaufen,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Scheiterhaufen
+http://www.wikidata.org/entity/Q18920398,Die tolle Susanne,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_tolle_Susanne
+http://www.wikidata.org/entity/Q18920625,Kamerad Hedwig,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Kamerad_Hedwig
+"http://www.wikidata.org/entity/Q18920334,""Leb’ wohl, Christina"",1945-01-01T00:00:00Z,""https://de.wikipedia.org/wiki/Leb%E2%80%99_wohl,_Christina"""
+http://www.wikidata.org/entity/Q18920443,Leuchtende Schatten,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Leuchtende_Schatten
+http://www.wikidata.org/entity/Q18920360,Sag’ die Wahrheit,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sag%E2%80%99_die_Wahrheit_(unvollendeter_Film)
+http://www.wikidata.org/entity/Q18920444,Sag’ endlich ja,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Sag%E2%80%99_endlich_ja
+http://www.wikidata.org/entity/Q18920275,Wir beide liebten Katharina,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wir_beide_liebten_Katharina
+http://www.wikidata.org/entity/Q19278073,Der stumme Gast,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_stumme_Gast
+http://www.wikidata.org/entity/Q19278227,Die Schenke zur ewigen Liebe,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Schenke_zur_ewigen_Liebe
+http://www.wikidata.org/entity/Q19278501,Dr. phil. Döderlein,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Dr._phil._D%C3%B6derlein
+http://www.wikidata.org/entity/Q19285079,Heidesommer,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Heidesommer
+http://www.wikidata.org/entity/Q73155942,Frühlingsmelodie,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Fr%C3%BChlingsmelodie
+http://www.wikidata.org/entity/Q73155915,Meine Herren Söhne,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Meine_Herren_S%C3%B6hne
+http://www.wikidata.org/entity/Q73157184,Rätsel der Nacht,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/R%C3%A4tsel_der_Nacht
+http://www.wikidata.org/entity/Q73155931,Wir seh’n uns wieder,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Wir_seh%E2%80%99n_uns_wieder
+http://www.wikidata.org/entity/Q80550620,Das Gesetz der Liebe,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Das_Gesetz_der_Liebe
+http://www.wikidata.org/entity/Q80550602,Die Schuld der Gabriele Rottweil,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Die_Schuld_der_Gabriele_Rottweil
+http://www.wikidata.org/entity/Q80550746,Eines Tages,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Eines_Tages_(Film)
+http://www.wikidata.org/entity/Q80550611,Erzieherin gesucht,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Erzieherin_gesucht
+http://www.wikidata.org/entity/Q80550942,Liebesheirat,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Liebesheirat_(Film)
+http://www.wikidata.org/entity/Q80550770,Philine,1945-01-01T00:00:00Z,https://de.wikipedia.org/wiki/Philine_(Film)
+http://www.wikidata.org/entity/Q2298888,Solistin Anna Alt,1945-01-22T00:00:00Z,https://de.wikipedia.org/wiki/Solistin_Anna_Alt
+http://www.wikidata.org/entity/Q55642352,Die Jahre vergehen,1945-02-06T00:00:00Z,https://de.wikipedia.org/wiki/Die_Jahre_vergehen_(1945)
+http://www.wikidata.org/entity/Q55642315,Die Brüder Noltenius,1945-02-23T00:00:00Z,https://de.wikipedia.org/wiki/Die_Br%C3%BCder_Noltenius
+http://www.wikidata.org/entity/Q51950660,Der Erbförster,1945-04-01T00:00:00Z,https://de.wikipedia.org/wiki/Der_Erbf%C3%B6rster_(1945)

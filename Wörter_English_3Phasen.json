@@ -1,0 +1,281 @@
+{
+  "Propaganda": {
+    "Gesamt": {
+      "Held": {
+        "Dutiful": 22,
+        "Determined": 18,
+        "Loving": 11,
+        "Brave": 11,
+        "Loyal": 10,
+        "Helpful": 9,
+        "Supportive": 8,
+        "Decisive": 6,
+        "Rescuing": 6,
+        "Dignified": 6,
+        "Suspicious": 5,
+        "Resolute": 5,
+        "Rival": 5,
+        "Resourceful": 5,
+        "Conflicted": 4,
+        "Successful": 4,
+        "Sacrificing": 4,
+        "Respectful": 4,
+        "Caring": 4,
+        "Investigative": 4,
+        "Confessing": 3,
+        "Persuasive": 3,
+        "Returning": 3,
+        "Leading": 3,
+        "Competitive": 3,
+        "Rebellious": 3,
+        "Ambitious": 3,
+        "Protective": 3,
+        "Romantic": 3,
+        "Nationalist": 3,
+        "Pleading": 3
+      },
+      "Opfer": {
+        "Loving": 12,
+        "Impoverished": 5,
+        "Threatened": 5,
+        "Abandoned": 5,
+        "Disgraced": 4,
+        "Devoted": 4,
+        "Supportive": 4,
+        "Dutiful": 4,
+        "Sacrificing": 4,
+        "Exploited": 4,
+        "Frantic": 3,
+        "Discovering": 3,
+        "Begging": 3,
+        "Romantic": 3,
+        "Trusting": 3,
+        "Helpful": 3,
+        "Innocent": 3,
+        "Loyal": 3,
+        "Loved": 3,
+        "Arrested": 3,
+        "Naive": 3,
+        "Talented": 3
+      },
+      "Schurke": {
+        "Manipulative": 12,
+        "Scheming": 11,
+        "Calculating": 8,
+        "Devious": 8,
+        "Violent": 7,
+        "Gangster": 6,
+        "Opportunistic": 6,
+        "Oppressive": 6,
+        "Criminal": 5,
+        "Deceptive": 5,
+        "Deceitful": 5,
+        "Exploitative": 5,
+        "Antagonistic": 5,
+        "Gambling": 5,
+        "Mastermind": 4,
+        "Destructive": 4,
+        "Demanding": 4,
+        "Greedy": 4,
+        "Powerful": 4,
+        "Cowardly": 4,
+        "Insane": 3,
+        "Testifying": 3,
+        "Threatening": 3,
+        "Jealous": 3,
+        "Controlling": 3,
+        "Treacherous": 3,
+        "Revengeful": 3,
+        "Abandoning": 3,
+        "Tormented": 3
+      }
+    },
+    "Vor_1939": {
+      "Held": {
+        "Dutiful": 15,
+        "Determined": 10,
+        "Loyal": 7,
+        "Loving": 7,
+        "Helpful": 6,
+        "Decisive": 4,
+        "Rival": 4,
+        "Brave": 4,
+        "Conflicted": 3,
+        "Confessing": 3,
+        "Sacrificing": 3,
+        "Returning": 3,
+        "Ambitious": 3,
+        "Rescuing": 3,
+        "Caring": 3,
+        "Resourceful": 3,
+        "Romantic": 3
+      },
+      "Opfer": {
+        "Loving": 9,
+        "Impoverished": 5,
+        "Supportive": 3,
+        "Romantic": 3,
+        "Trusting": 3,
+        "Helpful": 3,
+        "Sacrificing": 3,
+        "Threatened": 3
+      },
+      "Schurke": {
+        "Calculating": 5,
+        "Criminal": 4,
+        "Gangster": 4,
+        "Demanding": 4,
+        "Violent": 4,
+        "Manipulative": 4,
+        "Deceitful": 4,
+        "Opportunistic": 4,
+        "Oppressive": 4,
+        "Mastermind": 3,
+        "Destructive": 3,
+        "Deceptive": 3,
+        "Exploitative": 3,
+        "Devious": 3,
+        "Controlling": 3
+      }
+    },
+    "1939_bis_1942": {
+      "Held": {
+        "Determined": 7,
+        "Dutiful": 6,
+        "Supportive": 5,
+        "Resolute": 4,
+        "Successful": 3,
+        "Nationalist": 3,
+        "Loving": 3
+      },
+      "Opfer": {
+        "Loving": 3,
+        "Dutiful": 3
+      },
+      "Schurke": {
+        "Manipulative": 6,
+        "Scheming": 5,
+        "Devious": 4,
+        "Violent": 3,
+        "Calculating": 3,
+        "Antagonistic": 3
+      }
+    },
+    "Ab_1943": {
+      "Held": {
+        "Brave": 7,
+        "Dignified": 6,
+        "Pleading": 3,
+        "Rescuing": 3,
+        "Loyal": 3
+      },
+      "Opfer": {
+        "Abandoned": 3
+      },
+      "Schurke": {
+        "Scheming": 4,
+        "Gambling": 3,
+        "Cowardly": 3,
+        "Tormented": 3
+      }
+    }
+  },
+  "Unterhaltung": {
+    "Gesamt": {
+      "Held": {
+        "Helpful": 9,
+        "Dutiful": 9,
+        "Resourceful": 8,
+        "Determined": 8,
+        "Loving": 6,
+        "Romantic": 6,
+        "Investigative": 6,
+        "Wealthy": 5,
+        "Involved": 5,
+        "Deceptive": 4,
+        "Supportive": 4,
+        "Affectionate": 4,
+        "Protective": 4,
+        "Engaged": 3,
+        "Thwarting": 3,
+        "Successful": 3,
+        "Opportunistic": 3,
+        "Incognito": 3,
+        "Passionate": 3,
+        "Enterprising": 3,
+        "Attractive": 3
+      },
+      "Opfer": {
+        "Romantic": 5,
+        "Mistaken": 4,
+        "Loving": 4,
+        "Beautiful": 3,
+        "Helpful": 3,
+        "Abandoned": 3,
+        "Misunderstood": 3,
+        "Singer": 3,
+        "Murdered": 3
+      },
+      "Schurke": {
+        "Deceptive": 6,
+        "Criminal": 6,
+        "Deceitful": 5,
+        "Scheming": 5,
+        "Jealous": 4,
+        "Adulterous": 4,
+        "Devious": 3,
+        "Shady": 3,
+        "Manipulative": 3,
+        "Secretive": 3,
+        "Vengeful": 3,
+        "Blackmailing": 3
+      }
+    },
+    "Vor_1939": {
+      "Held": {
+        "Helpful": 9,
+        "Resourceful": 7,
+        "Determined": 7,
+        "Dutiful": 7,
+        "Romantic": 5,
+        "Deceptive": 4,
+        "Wealthy": 4,
+        "Affectionate": 4,
+        "Protective": 4,
+        "Involved": 4,
+        "Supportive": 3,
+        "Thwarting": 3,
+        "Successful": 3
+      },
+      "Opfer": {
+        "Mistaken": 4,
+        "Romantic": 4,
+        "Beautiful": 3,
+        "Loving": 3
+      },
+      "Schurke": {
+        "Deceptive": 5,
+        "Criminal": 5,
+        "Scheming": 5,
+        "Deceitful": 4,
+        "Jealous": 3,
+        "Manipulative": 3,
+        "Secretive": 3,
+        "Vengeful": 3
+      }
+    },
+    "1939_bis_1942": {
+      "Held": {
+        "Investigative": 4,
+        "Loving": 3
+      },
+      "Opfer": {},
+      "Schurke": {}
+    },
+    "Ab_1943": {
+      "Held": {},
+      "Opfer": {},
+      "Schurke": {}
+    }
+  }
+}

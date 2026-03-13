@@ -1,0 +1,2559 @@
+[
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Dr. Mabuse",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "wahnsinnig",
+          "manipulativ",
+          "genial",
+          "zerstörerisch",
+          "geistig präsent"
+        ]
+      },
+      {
+        "name": "Professor Baum",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "beeinflussbar",
+          "psychisch labil",
+          "besessen",
+          "verantwortungslos"
+        ]
+      },
+      {
+        "name": "Kommissar Lohmann",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "hartnäckig",
+          "intelligent",
+          "pflichtbewusst",
+          "unbestechlich"
+        ]
+      },
+      {
+        "name": "Kent",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "reuemütig",
+          "aussteiger",
+          "hilfsbereit",
+          "ängstlich"
+        ]
+      },
+      {
+        "name": "Hofmeister",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verängstigt",
+          "wahnsinnig",
+          "hilflos",
+          "informant"
+        ]
+      }
+    ],
+    "film_titel": "Das Testament des Dr. Mabuse",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Opfermythos",
+        "Feindbild Kommunismus",
+        "Nationaler Erwachen"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Fritz Brand",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "SA-Mann",
+          "aggressiv",
+          "nationalistisch",
+          "manipulativ"
+        ]
+      },
+      {
+        "name": "Anni Baumann",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "hin- und hergerissen",
+          "manipulierbar",
+          "verliebt"
+        ]
+      },
+      {
+        "name": "Turow",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sowjetagent",
+          "manipulativ",
+          "hinterlistig"
+        ]
+      },
+      {
+        "name": "Erich Lohner",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Kind",
+        "codewoerter": [
+          "arm",
+          "leichtgläubig",
+          "nationalistisch",
+          "jung"
+        ]
+      },
+      {
+        "name": "Vater Brand",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Senior",
+        "codewoerter": [
+          "Sozialdemokrat",
+          "arbeitslos",
+          "besorgt",
+          "wandelbar"
+        ]
+      }
+    ],
+    "film_titel": "S.A. Mann Brand",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Fritz Lobheimer",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Leichtsinnig",
+          "Liebhaber",
+          "Ehrenhaft",
+          "Tragisch"
+        ]
+      },
+      {
+        "name": "Christine",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Naiv",
+          "Verliebt",
+          "Verzweifelt"
+        ]
+      },
+      {
+        "name": "Baronin Eggersdorf",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verführerisch",
+          "Egoistisch",
+          "Verheiratet"
+        ]
+      },
+      {
+        "name": "Baron Eggersdorf",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Ehrgeizig",
+          "Rachsüchtig",
+          "Konventionell"
+        ]
+      },
+      {
+        "name": "Theo Kaiser",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Loyal",
+          "Freund",
+          "Idealistisch"
+        ]
+      }
+    ],
+    "film_titel": "Liebelei",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Opfermythos",
+        "Heroisierung",
+        "Feindbildkonstruktion"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Hans Westmar",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Märtyrer",
+          "SA-Mann",
+          "idealistisch",
+          "Aufopferung"
+        ]
+      },
+      {
+        "name": "Kommunistische Partei Anhänger",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Mörder",
+          "ideologisch verblendet",
+          "gewalttätig"
+        ]
+      }
+    ],
+    "film_titel": "Hans Westmar",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Verklärung des Künstlertums",
+        "Harmoniebedürfnis",
+        "Sentimentaler Eskapismus"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Franz Schubert",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Künstler",
+          "Genie",
+          "sensibel",
+          "idealistisch",
+          "liebesbedürftig"
+        ]
+      },
+      {
+        "name": "Emmy",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "gutmütig",
+          "naiv",
+          "unerfüllte Liebe"
+        ]
+      },
+      {
+        "name": "Antonio Salieri",
+        "rolle": "Unterstützer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Mentor",
+          "Förderer",
+          "wohlwollend"
+        ]
+      },
+      {
+        "name": "Gräfin Caroline Esterházy",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "erratisch",
+          "impulsiv",
+          "Hin-und-Hergerissen",
+          "gesellschaftlicher Zwang"
+        ]
+      },
+      {
+        "name": "Graf Esterházy",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "manipulativ",
+          "traditionsbewusst",
+          "Standesdünkel"
+        ]
+      }
+    ],
+    "film_titel": "Leise flehen meine Lieder",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Peter Frank",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "engagiert",
+          "erfolgreich",
+          "trinkfest",
+          "liebenswert"
+        ]
+      },
+      {
+        "name": "Gina Stumm",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ehrgeizig",
+          "selbstbewusst",
+          "liebevoll"
+        ]
+      },
+      {
+        "name": "Bockelmann",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Senior",
+        "codewoerter": [
+          "grantig",
+          "kauzig",
+          "arbeitsam"
+        ]
+      },
+      {
+        "name": "Justus Bockelmann",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "fromm",
+          "geldgierig",
+          "intrigant"
+        ]
+      },
+      {
+        "name": "Britta Bockelmann",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "geldgierig",
+          "intrigant"
+        ]
+      }
+    ],
+    "film_titel": "Lachende Erben",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Opfermythos",
+        "Heldentod",
+        "Kriegsverherrlichung"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Kapitänleutnant Liers",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "pflichtbewusst",
+          "entschlossen",
+          "vaterländisch"
+        ]
+      },
+      {
+        "name": "Fredericks",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "selbstaufopfernd",
+          "patriotisch"
+        ]
+      },
+      {
+        "name": "Petermann",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "selbstaufopfernd",
+          "patriotisch"
+        ]
+      }
+    ],
+    "film_titel": "Morgenrot",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Verherrlichung deutscher Heldentums und Entschlossenheit",
+        "Positive Darstellung deutscher Technologie und Expertise (Flugzeug, Funk)",
+        "Nationaler Zusammenhalt und Hilfsbereitschaft (Funkamateur, Hella, Udet)",
+        "Koloniale Attitüde: Deutsche als Retter der Eskimos und Führer"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Professor Lorenz",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verschollen",
+          "Hilfsbedürftig",
+          "Forscher"
+        ]
+      },
+      {
+        "name": "Dr. Johannes Krafft",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Entschlossen",
+          "Retter",
+          "Verantwortungsbewusst"
+        ]
+      },
+      {
+        "name": "Hella",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Mutig",
+          "Hilfsbereit",
+          "Ehefrau"
+        ]
+      },
+      {
+        "name": "Ernst Udet",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Retter",
+          "Flieger-Ass",
+          "Führer"
+        ]
+      }
+    ],
+    "film_titel": "SOS Eisberg",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Elfriede Albing",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Jugendlich",
+        "codewoerter": [
+          "ehrgeizig",
+          "liebend",
+          "zielstrebig"
+        ]
+      },
+      {
+        "name": "Knud Sengbusch",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Jugendlich",
+        "codewoerter": [
+          "loyal",
+          "verliebt",
+          "selbstlos"
+        ]
+      },
+      {
+        "name": "Direktor Brodersen",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "konservativ",
+          "verständnisvoll"
+        ]
+      },
+      {
+        "name": "Dr. Kerner",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "zurückhaltend",
+          "pflichtbewusst"
+        ]
+      }
+    ],
+    "film_titel": "Reifende Jugend",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Viktor Hempel",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Kleindarsteller",
+          "ehrgeizig",
+          "unfreiwillig komisch",
+          "ungeschickt"
+        ]
+      },
+      {
+        "name": "Susanne Lohr",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sängerin",
+          "anpassungsfähig",
+          "selbstbewusst",
+          "verliebt"
+        ]
+      },
+      {
+        "name": "Robert",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Frauenkenner",
+          "skeptisch",
+          "neugierig",
+          "verliebt"
+        ]
+      },
+      {
+        "name": "Punkertin",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Theateragent",
+          "geschäftstüchtig",
+          "ahnungslos"
+        ]
+      },
+      {
+        "name": "Lilian",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Nummerngirl",
+          "blond",
+          "naiv"
+        ]
+      }
+    ],
+    "film_titel": "Viktor und Viktoria",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Mac Allan",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Visionär",
+          "Ingenieur",
+          "beharrlich",
+          "idealistisch"
+        ]
+      },
+      {
+        "name": "Mary Allan",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "treu",
+          "unterstützend"
+        ]
+      },
+      {
+        "name": "Woolf",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Spekulant",
+          "skrupellos",
+          "machtgierig",
+          "saboteur"
+        ]
+      },
+      {
+        "name": "Hobby",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sprengmeister",
+          "loyal",
+          "Freund"
+        ]
+      }
+    ],
+    "film_titel": "Der Tunnel",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Ricardo",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Tenor",
+          "ehrgeizig",
+          "unglücklich verliebt",
+          "talentiert",
+          "Freundschaft"
+        ]
+      },
+      {
+        "name": "Rigo",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Musikclown",
+          "Freund",
+          "liebenswert",
+          "erfolgreich"
+        ]
+      },
+      {
+        "name": "Nina",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Schallplattenverkäuferin",
+          "verliebt",
+          "entscheidungfreudig"
+        ]
+      }
+    ],
+    "film_titel": "Ein Lied geht um die Welt",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Juliette",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Friseuse",
+          "abenteuerlustig",
+          "sängerisch",
+          "liebenswert"
+        ]
+      },
+      {
+        "name": "Marquis de Pontignac",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "adlig",
+          "hartnäckig",
+          "verliebt",
+          "verletzlich"
+        ]
+      },
+      {
+        "name": "Didier",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Komponist",
+          "eifersüchtig",
+          "talentiert",
+          "missverstanden"
+        ]
+      },
+      {
+        "name": "Kaiserin",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "kaiserlich",
+          "misstrauisch",
+          "würdevoll"
+        ]
+      }
+    ],
+    "film_titel": "Ich und die Kaiserin",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Dr. Felix Rainer",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "verständnisvoll",
+          "eifersüchtig",
+          "ehewillig"
+        ]
+      },
+      {
+        "name": "Madelaine Wengert",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "sportbesessen",
+          "selbstbewusst",
+          "unabhängig",
+          "einsichtig"
+        ]
+      },
+      {
+        "name": "Luise",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "freundschaftlich",
+          "verständnisvoll"
+        ]
+      },
+      {
+        "name": "Adolf",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sportsfreund"
+        ]
+      }
+    ],
+    "film_titel": "Madame ne veut pas denfants",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Fürst Leopold von Anhalt-Dessau",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "pflichtbewusst",
+          "entschlossen",
+          "leichtgläubig"
+        ]
+      },
+      {
+        "name": "Anneliese Föhse",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "liebend",
+          "treu",
+          "unbeirrt",
+          "tapfer"
+        ]
+      },
+      {
+        "name": "Fürstenmutter",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "intrigant",
+          "dominant",
+          "standesbewusst",
+          "manipulativ"
+        ]
+      },
+      {
+        "name": "Marie von Hessen",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verbittert",
+          "eifersüchtig"
+        ]
+      },
+      {
+        "name": "Schulamtskandidat Schmitt",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ungewollt",
+          "Marionette"
+        ]
+      }
+    ],
+    "film_titel": "Des jungen Dessauers große Liebe",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Margit Raday",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "engagiert",
+          "loyal",
+          "verantwortungsbewusst",
+          "quicklebendig"
+        ]
+      },
+      {
+        "name": "Bruno Plaumann",
+        "rolle": "neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Fabrikbesitzer",
+          "geschäftsorientiert"
+        ]
+      },
+      {
+        "name": "Lambach",
+        "rolle": "neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Erfinder",
+          "Patent",
+          "verlobt"
+        ]
+      },
+      {
+        "name": "Bobby Brandt",
+        "rolle": "neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Fotograf"
+        ]
+      }
+    ],
+    "film_titel": "Liebe muß verstanden sein",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Führerkult",
+        "Militärische Stärke",
+        "Nationalstolz"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Friedrich II.",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "strategisch",
+          "entschlossen",
+          "Führerfigur"
+        ]
+      },
+      {
+        "name": "Hans von Wustrow",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "mutig",
+          "patriotisch",
+          "liebend"
+        ]
+      },
+      {
+        "name": "Charlotte von Mudrach",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "unschuldig",
+          "gefährdet",
+          "Gräfin"
+        ]
+      },
+      {
+        "name": "Christian",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "gläubig",
+          "pflichtbewusst",
+          "Soldat"
+        ]
+      },
+      {
+        "name": "Georg",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "gefallen",
+          "treu"
+        ]
+      },
+      {
+        "name": "Rawitsch",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "opportunistisch",
+          "feindlich"
+        ]
+      }
+    ],
+    "film_titel": "Der Choral von Leuthen",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Blut und Boden",
+        "Opferbereitschaft für das Vaterland",
+        "Volksgemeinschaft"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Andreas Hofer",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Freiheitskämpfer",
+          "Anführer",
+          "Verfolgter"
+        ]
+      },
+      {
+        "name": "Bauer Pfandler",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Gastgeber",
+          "Helfer",
+          "Loyalität"
+        ]
+      },
+      {
+        "name": "Raffl",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verräter",
+          "Ehrgeizling",
+          "Judas",
+          "Opportunist"
+        ]
+      },
+      {
+        "name": "Josefa",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Magd",
+          "Warnende",
+          "Tod",
+          "Aufopferung"
+        ]
+      }
+    ],
+    "film_titel": "Der Judas von Tirol",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Hauptmann Bergall/Gran",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Geheimdienstmann",
+          "Gerissen",
+          "Zielstrebig",
+          "Listig"
+        ]
+      },
+      {
+        "name": "Viola Dolleen",
+        "rolle": "Nebenfigur",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Naiv",
+          "Liebend",
+          "Tochter"
+        ]
+      },
+      {
+        "name": "Hauptmann Gordon",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Konkurrent",
+          "Hinterhältig",
+          "Skrupellos"
+        ]
+      },
+      {
+        "name": "Frau Mervin",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verräterin",
+          "Skrupellos"
+        ]
+      },
+      {
+        "name": "Beppo",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verräter",
+          "Handlanger"
+        ]
+      },
+      {
+        "name": "Tschernikoff",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Senior",
+        "codewoerter": [
+          "Kunsthändler",
+          "Schlau",
+          "Geschäftstüchtig"
+        ]
+      },
+      {
+        "name": "Bianca",
+        "rolle": "Nebenfigur",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Ehefrau",
+          "Liebhaberin"
+        ]
+      },
+      {
+        "name": "Pietro Broccardo",
+        "rolle": "Nebenfigur",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Maler",
+          "Liebhaber",
+          "Sanft"
+        ]
+      },
+      {
+        "name": "Italienischer Ingenieur",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Erfinder",
+          "Getötet"
+        ]
+      }
+    ],
+    "film_titel": "Ein gewisser Herr Gran",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Heinz",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "clever",
+          "opportunistisch",
+          "charmant"
+        ]
+      },
+      {
+        "name": "Trude",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "neugierig",
+          "abenteuerlustig",
+          "naiv"
+        ]
+      },
+      {
+        "name": "Bürgermeister",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "korrupt",
+          "überfordert",
+          "einfältig"
+        ]
+      },
+      {
+        "name": "Fred",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "eifersüchtig",
+          "zurückgehalten"
+        ]
+      },
+      {
+        "name": "Schneidermeister Berger",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "korrupt",
+          "egoistisch"
+        ]
+      }
+    ],
+    "film_titel": "Eine Stadt steht kopf",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Gutsbesitzer",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "weltabgewandt",
+          "esoterisch",
+          "leichtgläubig",
+          "verantwortungslos"
+        ]
+      },
+      {
+        "name": "Schriftstellerin",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Menschenfreundin",
+          "empathisch",
+          "lebensbejahend",
+          "rettend"
+        ]
+      }
+    ],
+    "film_titel": "Wenn am Sonntagabend die Dorfmusik spielt",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Joseph Lanner",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "etabliert",
+          "eigensinnig",
+          "Konkurrent",
+          "Komponist"
+        ]
+      },
+      {
+        "name": "Johann Strauß",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ehrgeizig",
+          "innovativ",
+          "Herausforderer",
+          "Komponist"
+        ]
+      },
+      {
+        "name": "Queen Victoria",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "Monarchin",
+          "entschlossen"
+        ]
+      },
+      {
+        "name": "Albert von Sachsen-Coburg und Gotha",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "zurückhaltend",
+          "Prinz"
+        ]
+      },
+      {
+        "name": "Sir Philips",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "britisch",
+          "Emissär",
+          "vermittler"
+        ]
+      },
+      {
+        "name": "Katharina (Katti) Lanner",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "tochterliebend",
+          "eigenwillig",
+          "musikalisch"
+        ]
+      },
+      {
+        "name": "Susi",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "freundschaftlich",
+          "musikalisch"
+        ]
+      },
+      {
+        "name": "Gustl",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Pauker",
+          "einfallsreich",
+          "verliebt"
+        ]
+      }
+    ],
+    "film_titel": "Walzerkrieg",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Anna Berger",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verzweifelt",
+          "selbstmordgefährdet",
+          "pragmatisch",
+          "überlebenswillig"
+        ]
+      },
+      {
+        "name": "Hans Schmidt",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "selbstlos",
+          "hilfsbereit",
+          "arbeitslos",
+          "erfinderisch",
+          "ausdauernd"
+        ]
+      },
+      {
+        "name": "Kautionsnehmer (Gauner)",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "betrügerisch",
+          "skrupellos"
+        ]
+      },
+      {
+        "name": "Mitbewohner der Mietskaserne",
+        "rolle": "Held",
+        "geschlecht": "unbekannt",
+        "alter": "unbekannt",
+        "codewoerter": [
+          "solidarisch",
+          "hilfsbereit",
+          "gemeinschaftlich"
+        ]
+      }
+    ],
+    "film_titel": "Sonnenstrahl",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Ellinor Blackwell",
+        "rolle": "keine",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "vermögend",
+          "ausschweifend",
+          "ehewillig"
+        ]
+      },
+      {
+        "name": "Tobby Blackwell",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "geschäftstüchtig",
+          "planend",
+          "liebend"
+        ]
+      },
+      {
+        "name": "Comtesse Stefanie von Weidling-Weidling",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "unzufrieden",
+          "anpassungsfähig",
+          "liebend"
+        ]
+      },
+      {
+        "name": "Graf Leopold von Weidling-Weidling",
+        "rolle": "keine",
+        "geschlecht": "m",
+        "alter": "Senior",
+        "codewoerter": [
+          "Schürzenjäger",
+          "verschwenderisch",
+          "ehewillig"
+        ]
+      },
+      {
+        "name": "Ismael Pascha",
+        "rolle": "keine",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "hilfsbereit"
+        ]
+      }
+    ],
+    "film_titel": "Saison in Kairo",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Lore Steinkopf",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ehrgeizig",
+          "fokussiert",
+          "sportlich"
+        ]
+      },
+      {
+        "name": "José Barrada",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "besitzergreifend",
+          "eifersüchtig",
+          "verliebt",
+          "impulsiv"
+        ]
+      },
+      {
+        "name": "Georg",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ehrgeizig",
+          "kämpferisch",
+          "sportlich"
+        ]
+      },
+      {
+        "name": "Karl",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "erschöpft",
+          "sportlich"
+        ]
+      },
+      {
+        "name": "Eveline",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "betrogen",
+          "verzweifelt"
+        ]
+      },
+      {
+        "name": "Else",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Freundin",
+          "unterstützend"
+        ]
+      }
+    ],
+    "film_titel": "Der Läufer von Marathon",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Savedra",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "pflichtbewusst",
+          "liebevoll",
+          "eifersüchtig",
+          "entschlossen"
+        ]
+      },
+      {
+        "name": "Marion",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "besorgt",
+          "verschuldet",
+          "selbstaufopfernd"
+        ]
+      },
+      {
+        "name": "Patesco",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ausbeuterisch",
+          "skrupellos",
+          "Mädchenhändler"
+        ]
+      },
+      {
+        "name": "Kapitän Rustan",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verbrecherisch",
+          "gewalttätig"
+        ]
+      },
+      {
+        "name": "Mendozza",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "pflichtbewusst",
+          "Vorgesetzter"
+        ]
+      }
+    ],
+    "film_titel": "Der Stern von Valencia",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Lotte März",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "naiv",
+          "kompetent",
+          "veränderbar",
+          "Leidtragende"
+        ]
+      },
+      {
+        "name": "Fritz Maldorf",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "manipulativ",
+          "flirtwillig",
+          "opportunistisch",
+          "Wendehals"
+        ]
+      },
+      {
+        "name": "Herr Leschke",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "diskriminierend",
+          "zynisch",
+          "Personalleiter"
+        ]
+      },
+      {
+        "name": "Herr Mönckeberg",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Chef",
+          "misstrauisch",
+          "eitel"
+        ]
+      },
+      {
+        "name": "Lydia",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "flatterhaft",
+          "eitel",
+          "intrigant",
+          "Geliebte"
+        ]
+      }
+    ],
+    "film_titel": "Das häßliche Mädchen",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Antikommunismus",
+        "Opfermythos",
+        "Volksgemeinschaft"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Laudy",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Ingenieur",
+          "Flüchtling",
+          "Malaria"
+        ]
+      },
+      {
+        "name": "Kristja Laudy",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "beschützend",
+          "Flüchtling"
+        ]
+      },
+      {
+        "name": "Arneth",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verbittert",
+          "zynisch",
+          "autoritär",
+          "Instruktionsoffizier",
+          "geläutert"
+        ]
+      },
+      {
+        "name": "Sowjetkommissar",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "brutal",
+          "ideologisch",
+          "skrupellos"
+        ]
+      },
+      {
+        "name": "Wolgadeutsche Denunziantin",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verzweifelt",
+          "opportunistisch",
+          "reumütig"
+        ]
+      },
+      {
+        "name": "Mannlinger",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Meuterer",
+          "aufhetzend"
+        ]
+      },
+      {
+        "name": "Peter",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "treu",
+          "hilfsbereit",
+          "jung"
+        ]
+      }
+    ],
+    "film_titel": "Flüchtlinge",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Susanne Lamond/Laya",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Prinzessin",
+          "Zigarettenverkäuferin",
+          "Entscheidungsfreudig",
+          "Liebend"
+        ]
+      },
+      {
+        "name": "Attaché Stone",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verliebt",
+          "Hartnäckig",
+          "Smart"
+        ]
+      },
+      {
+        "name": "Lilo Taro",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Thronprätendent"
+        ]
+      },
+      {
+        "name": "Gouverneur Harrison",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Machtbesessen",
+          "Politisch",
+          "Intrigant"
+        ]
+      },
+      {
+        "name": "Bessy",
+        "rolle": "Neutral",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Nichte",
+          "Verliebt"
+        ]
+      },
+      {
+        "name": "Buffy",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sekretär",
+          "Verliebt"
+        ]
+      }
+    ],
+    "film_titel": "Die Blume von Hawaii",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Frank Gebhard",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Erfinder",
+          "Ingenieur",
+          "naiv",
+          "rechtschaffen"
+        ]
+      },
+      {
+        "name": "Ellen Brinkmann",
+        "rolle": "Nebenfigur",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Verlobte",
+          "Tochter"
+        ]
+      },
+      {
+        "name": "Sucharow",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Wirtschaftsspion",
+          "skrupellos",
+          "Agent",
+          "Drahtzieher"
+        ]
+      },
+      {
+        "name": "Iwan Keller",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Spion",
+          "Handlanger"
+        ]
+      },
+      {
+        "name": "Dora Green",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Kabarettsängerin",
+          "Komplizin",
+          "manipuliert",
+          "geläutert"
+        ]
+      }
+    ],
+    "film_titel": "Salon Dora Green",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Harry",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "naiv",
+          "leichtgläubig",
+          "verschwenderisch",
+          "ehrlich"
+        ]
+      },
+      {
+        "name": "Fritz",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "opportunistisch",
+          "diebisch",
+          "neiderfüllt"
+        ]
+      },
+      {
+        "name": "Anni",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "liebend",
+          "misstrauisch",
+          "selbstständig"
+        ]
+      },
+      {
+        "name": "Lissy Verhagen",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "oberflächlich",
+          "treulos",
+          "karriereorientiert"
+        ]
+      }
+    ],
+    "film_titel": "Ein Unsichtbarer geht durch die Stadt",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Harry Peters",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Beauftragter",
+          "spitzfindig",
+          "detektivisch",
+          "waghalsig"
+        ]
+      },
+      {
+        "name": "Betty Bergen",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sekretärin",
+          "hilfsbereit",
+          "loyal"
+        ]
+      },
+      {
+        "name": "Walter Volkmann",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Geschäftsmann",
+          "betrogen"
+        ]
+      },
+      {
+        "name": "Eva Volkmann",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "mutmaßliche Witwe",
+          "Mitwisserin",
+          "betrügerisch"
+        ]
+      },
+      {
+        "name": "Baron Moll",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ominös",
+          "undurchsichtig",
+          "Betrüger"
+        ]
+      },
+      {
+        "name": "Schöning",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Kompagnon",
+          "Betrüger"
+        ]
+      },
+      {
+        "name": "Geiersbacher",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Bergführer",
+          "unschuldig"
+        ]
+      }
+    ],
+    "film_titel": "Sprung in den Abgrund",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Benedikt Oberbucher",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Senior",
+        "codewoerter": [
+          "Gutmütig",
+          "Großzügig",
+          "Geiger",
+          "Aufopfernd"
+        ]
+      },
+      {
+        "name": "Hans Brandtner",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Liebend",
+          "Ehrlich",
+          "Geigenbauer",
+          "Naiv"
+        ]
+      },
+      {
+        "name": "Christine Schröder",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Blond",
+          "Verliebt",
+          "Beeinflussbar"
+        ]
+      },
+      {
+        "name": "Maria Schröder",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Kontrollierend",
+          "Manipulativ",
+          "Egoistisch"
+        ]
+      },
+      {
+        "name": "Franz Lechner",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Aufdringlich",
+          "Aggressiv"
+        ]
+      },
+      {
+        "name": "Otto",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Hilfsbereit"
+        ]
+      }
+    ],
+    "film_titel": "Die blonde Christl",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Hans Pinneberg",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "jung",
+          "liebevoll",
+          "arbeitslos",
+          "anpassungsfähig"
+        ]
+      },
+      {
+        "name": "Emma 'Lämmchen'",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "liebevoll",
+          "unterstützend",
+          "loyal"
+        ]
+      },
+      {
+        "name": "Hans' Stiefmutter",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "zwielichtig",
+          "bordellbetreibend",
+          "ausbeuterisch"
+        ]
+      },
+      {
+        "name": "Chef von Hans",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "ungerecht",
+          "egoistisch"
+        ]
+      }
+    ],
+    "film_titel": "Kleiner Mann  was nun?",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": true,
+      "propaganda_motive": [
+        "Volksgemeinschaft",
+        "Blut und Boden",
+        "Frauenbild"
+      ]
+    },
+    "charaktere": [
+      {
+        "name": "Henner Classen",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Flussschiffer",
+          "leichtgläubig",
+          "triebgesteuert",
+          "verführbar",
+          "Familienvater"
+        ]
+      },
+      {
+        "name": "Marie Classen",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Ehefrau",
+          "Mutter",
+          "betrogen",
+          "gutgläubig"
+        ]
+      },
+      {
+        "name": "Franz Classen",
+        "rolle": "Opfer",
+        "geschlecht": "m",
+        "alter": "Kind",
+        "codewoerter": [
+          "Sohn",
+          "unschuldig"
+        ]
+      },
+      {
+        "name": "Jakob",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Zugezogener",
+          "beschützend",
+          "moralisch",
+          "aufrichtig",
+          "gerecht"
+        ]
+      },
+      {
+        "name": "Gescha",
+        "rolle": "Schurke",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Diebin",
+          "verrucht",
+          "lasterhaft",
+          "amoralisch",
+          "manipulativ"
+        ]
+      }
+    ],
+    "film_titel": "Schleppzug M 17",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Fürst Lahovary/George Manolescu",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "trickreich",
+          "Verführer",
+          "Dieb",
+          "Doppelleben"
+        ]
+      },
+      {
+        "name": "Marion Lamond",
+        "rolle": "Neutral",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Detektivin",
+          "hartnäckig"
+        ]
+      },
+      {
+        "name": "Jan Hendricks",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Versicherungsdirektor",
+          "entschlossen"
+        ]
+      },
+      {
+        "name": "Olivia Hendricks",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "betrogen",
+          "naiv"
+        ]
+      },
+      {
+        "name": "Max Krause",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "kumpelhaft",
+          "Fluchthelfer"
+        ]
+      },
+      {
+        "name": "Gräfin Maria Freyenberg",
+        "rolle": "Opfer",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "getäuscht",
+          "treu"
+        ]
+      }
+    ],
+    "film_titel": "Manolescu, der Fürst der Diebe",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Sir Henry Godwin",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Kammersänger",
+          "Urlauber",
+          "romantisch"
+        ]
+      },
+      {
+        "name": "Blattner",
+        "rolle": "Begleiter",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Ballettmeister",
+          "Urlauber"
+        ]
+      },
+      {
+        "name": "Dolores",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Stenotypistin",
+          "romantisch",
+          "abenteuerlustig",
+          "naiv"
+        ]
+      },
+      {
+        "name": "Chef von Dolores",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Geschäftsreisender",
+          "vorsichtig"
+        ]
+      }
+    ],
+    "film_titel": "Es gibt nur eine Liebe",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Dr. Felix Rainer",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "verständnisvoll",
+          "eifersüchtig",
+          "kompromissbereit"
+        ]
+      },
+      {
+        "name": "Madelaine Wengert",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "selbstbewusst",
+          "sportlich",
+          "unabhängig",
+          "eigensinnig"
+        ]
+      },
+      {
+        "name": "Luise",
+        "rolle": "Nebenrolle",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Freundin",
+          "verständlich",
+          "hilfsbereit"
+        ]
+      },
+      {
+        "name": "Adolf",
+        "rolle": "Nebenrolle",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Sportsfreund",
+          "innig"
+        ]
+      }
+    ],
+    "film_titel": "Madame wünscht keine Kinder",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Käte",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "arbeitslos",
+          "initiativ",
+          "abenteuerlustig"
+        ]
+      },
+      {
+        "name": "Helmut Hofert",
+        "rolle": "Neutral",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "Unternehmer",
+          "wohlhabend",
+          "arbeitgeber"
+        ]
+      },
+      {
+        "name": "Trude",
+        "rolle": "Neutral",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "angestellte",
+          "überlastet"
+        ]
+      }
+    ],
+    "film_titel": "Keine Angst vor Liebe",
+    "film_jahr": "01.01.1933 01:00"
+  },
+  {
+    "film_propaganda": {
+      "is_propaganda": false,
+      "propaganda_motive": []
+    },
+    "charaktere": [
+      {
+        "name": "Lixie Hausner",
+        "rolle": "Held",
+        "geschlecht": "w",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "naiv",
+          "liebevoll",
+          "entschlossen",
+          "selbstlos"
+        ]
+      },
+      {
+        "name": "Theo Bruckner",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "talentiert",
+          "ehrgeizig",
+          "undankbar",
+          "einsichtig"
+        ]
+      },
+      {
+        "name": "Ricardo Gatti",
+        "rolle": "Held",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "charmant",
+          "hartnäckig",
+          "großzügig",
+          "ehrlich",
+          "enttäuscht"
+        ]
+      },
+      {
+        "name": "Baron Kleeberg",
+        "rolle": "Schurke",
+        "geschlecht": "m",
+        "alter": "Erwachsener",
+        "codewoerter": [
+          "verliebt",
+          "älter",
+          "adlig",
+          "Nebenbuhler"
+        ]
+      }
+    ],
+    "film_titel": "Ein Lied für Dich",
+    "film_jahr": "01.01.1933 01:00"
+  }
+]

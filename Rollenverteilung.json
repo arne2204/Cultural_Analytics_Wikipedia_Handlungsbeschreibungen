@@ -1,0 +1,113 @@
+{
+  "Propaganda": {
+    "Vor_1939": {
+      "total_figuren": 195,
+      "rollen_verteilung": {
+        "Held": 89,
+        "Opfer": 49,
+        "Schurke": 57
+      },
+      "alters_details": {
+        "Held": {
+          "Erwachsener": 82,
+          "Kind": 4,
+          "Jugendlich": 1,
+          "Senior": 2
+        },
+        "Opfer": {
+          "Erwachsener": 42,
+          "Kind": 4,
+          "Neutral": 1,
+          "Senior": 1,
+          "Jugendlich": 1
+        },
+        "Schurke": {
+          "Erwachsener": 56,
+          "Unklar": 1
+        }
+      }
+    },
+    "Ab_1939": {
+      "total_figuren": 305,
+      "rollen_verteilung": {
+        "Held": 139,
+        "Schurke": 96,
+        "Opfer": 70
+      },
+      "alters_details": {
+        "Held": {
+          "Erwachsener": 126,
+          "Kind": 9,
+          "Senior": 3,
+          "Jugendlich": 1
+        },
+        "Opfer": {
+          "Erwachsener": 64,
+          "Kind": 3,
+          "Unbekannt": 1,
+          "Verschiedene": 1,
+          "Senior": 1
+        },
+        "Schurke": {
+          "Erwachsener": 89,
+          "Unklar": 1,
+          "Kind": 1,
+          "Senior": 4,
+          "Jugendlich": 1
+        }
+      }
+    }
+  },
+  "Unterhaltung": {
+    "Vor_1939": {
+      "total_figuren": 542,
+      "rollen_verteilung": {
+        "Schurke": 170,
+        "Opfer": 76,
+        "Held": 296
+      },
+      "alters_details": {
+        "Held": {
+          "Erwachsener": 288,
+          "Jugendlich": 2,
+          "Kind": 4,
+          "Senior": 2
+        },
+        "Opfer": {
+          "Erwachsener": 64,
+          "Kind": 9,
+          "Senior": 3
+        },
+        "Schurke": {
+          "Erwachsener": 162,
+          "Senior": 5,
+          "Unbekannt": 2,
+          "Kind": 1
+        }
+      }
+    },
+    "Ab_1939": {
+      "total_figuren": 392,
+      "rollen_verteilung": {
+        "Held": 230,
+        "Schurke": 102,
+        "Opfer": 60
+      },
+      "alters_details": {
+        "Held": {
+          "Erwachsener": 222,
+          "Senior": 5,
+          "Kind": 3
+        },
+        "Opfer": {
+          "Erwachsener": 54,
+          "Kind": 6
+        },
+        "Schurke": {
+          "Erwachsener": 98,
+          "Senior": 4
+        }
+      }
+    }
+  }
+}

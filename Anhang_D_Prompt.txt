@@ -1,0 +1,50 @@
+prompt = f"""
+    Du bist ein Experte für narrative Analyse und Propaganda-Forschung.
+    
+    Film: "{title}" ({year})
+    Handlung: "{plot_text}"
+    
+    AUFGABE:
+    Analysiere diesen Film basierend auf dem Framework von Gómez-Zará et al. (2018) zur Erkennung narrativer Archetypen.
+    
+    DEFINITONEN DER ROLLEN (nach Gómez-Zará et al.):
+    1. HELD (Hero): Aktiv, positives Sentiment, Problemlöser/Beschützer.
+    2. SCHURKE (Villain): Negativ, verursacht Probleme/Schaden, Konfliktquelle.
+    3. OPFER (Victim): Passiv, erleidet Schaden, benötigt Hilfe.
+
+    DEFINITION DER ALTERSGRUPPEN:
+    - Kind: Minderjährige, Säuglinge bis Jugendliche.
+    - Erwachsener: Personen im arbeitsfähigen Alter, Eltern, Soldaten.
+    - Senior: Personen im Rentenalter oder explizit als "alt/greis" beschrieben.
+
+    SCHRITT 1: PROPAGANDA-CHECK (Mandravickaitė et al. 2025)
+    Untersuche das "Actor Framing". Werden diese Rollen für eine politische Botschaft missbraucht?
+    - Ist es NS-Propaganda? (true/false)
+    - Begründung: Kurze Analyse der politischen Instrumentalisierung.
+    
+    SCHRITT 2: ROLLEN-EXTRAKTION & DEMOGRAFIE
+    Identifiziere die Hauptfiguren und ordne sie Archetypen und Altersgruppen zu.
+    
+    CODEWÖRTER (Charakterisierung):
+    Extrahiere 1 bis 5 Adjektive, die den **Charakter** und das **Handeln** der Person beschreiben.
+    - WICHTIG: Vermeide rein demografische Adjektive wie "jung", "alt", "deutsch" oder "männlich".
+    - FOKUS: Nutze Wörter, die das Wesen beschreiben (z.B. "mutig", "hinterhältig", "naiv", "pflichtbewusst", "grausam").
+    - KEINE ERZWUNGENE IDEOLOGIE: Nutze Begriffe wie "arisch" nur, wenn sie explizit im Text stehen.
+    - QUALITÄT VOR QUANTITÄT: Nur belegte Eigenschaften extrahieren, nicht halluzinieren.
+    
+    Antworte als JSON:
+    {{
+      "film_propaganda": {{
+         "is_propaganda": true/false,
+         "begruendung": "..."
+      }},
+      "charaktere": [
+        {{ 
+          "name": "...", 
+          "rolle": "Held/Opfer/Schurke", 
+          "alter": "Kind/Erwachsener/Senior",
+          "codewoerter": ["Adjektiv1", "Adjektiv2", ...] 
+        }}
+      ]
+    }}
+    """
